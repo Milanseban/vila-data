@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T19:37:00Z",
+ "generated_at": "2026-12-02T20:16:11Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-02T19:37:00Z",
+   "checked_at": "2026-12-02T20:16:11Z",
    "status": "fresh",
-   "last_success_at": "2026-12-02T19:37:00Z",
+   "last_success_at": "2026-12-02T20:16:11Z",
    "error": null,
    "groups": [
     {
@@ -62,7 +62,7 @@
     "name": "Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-02T19:37:00Z",
+   "checked_at": "2026-12-02T20:16:11Z",
    "error": "PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []",
    "last_success_at": null,
    "status": "stale",
@@ -94,9 +94,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-02T19:37:00Z",
+   "checked_at": "2026-12-02T20:16:11Z",
    "status": "fresh",
-   "last_success_at": "2026-12-02T19:37:00Z",
+   "last_success_at": "2026-12-02T20:16:11Z",
    "error": null,
    "groups": [
     {
@@ -133,9 +133,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-02T19:37:00Z",
+   "checked_at": "2026-12-02T20:16:11Z",
    "status": "fresh",
-   "last_success_at": "2026-12-02T19:37:00Z",
+   "last_success_at": "2026-12-02T20:16:11Z",
    "error": null,
    "groups": [
     {
