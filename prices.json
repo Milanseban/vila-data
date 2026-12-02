@@ -1,0 +1,244 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-02T16:19:54Z",
+ "crops": [
+  {
+   "id": "rubber",
+   "source": {
+    "name": "Rubber Board",
+    "url": "https://www.rubberboard.gov.in/public?lang=E"
+   },
+   "checked_at": "2026-12-02T16:19:54Z",
+   "status": "fresh",
+   "last_success_at": "2026-12-02T16:19:54Z",
+   "error": null,
+   "groups": [
+    {
+     "id": "kottayam",
+     "market": "Kottayam",
+     "unit": "INR per 100 kg",
+     "price_date": "2026-12-02",
+     "rows": [
+      {
+       "grade": "RSS4",
+       "price": "27500.0"
+      },
+      {
+       "grade": "RSS5",
+       "price": "27000.0"
+      },
+      {
+       "grade": "ISNR20",
+       "price": "25200.0"
+      },
+      {
+       "grade": "Latex(60%)",
+       "price": "17225.0"
+      }
+     ]
+    },
+    {
+     "id": "kochi",
+     "market": "Kochi",
+     "unit": "INR per 100 kg",
+     "price_date": "2026-12-02",
+     "rows": [
+      {
+       "grade": "RSS4",
+       "price": "27500.0"
+      },
+      {
+       "grade": "RSS5",
+       "price": "27000.0"
+      }
+     ]
+    }
+   ],
+   "publisher_note": "** The prices shown above do not include GST @ 5% on purchase and expenses towards transportation, warehousing and other incidentals. The above prices are reference prices only."
+  },
+  {
+   "id": "pepper",
+   "source": {
+    "name": "Spices Board (IPSTA)",
+    "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
+   },
+   "checked_at": "2026-12-02T16:19:54Z",
+   "error": "PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []",
+   "last_success_at": null,
+   "status": "unavailable",
+   "groups": []
+  },
+  {
+   "id": "cardamom",
+   "source": {
+    "name": "Spices Board e-auction",
+    "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
+   },
+   "checked_at": "2026-12-02T16:19:54Z",
+   "status": "fresh",
+   "last_success_at": "2026-12-02T16:19:54Z",
+   "error": null,
+   "groups": [
+    {
+     "id": "small_cardamom_auctions",
+     "market": "e-auction",
+     "unit": "INR per kg",
+     "price_date": "2026-12-02",
+     "rows": [
+      {
+       "auctioneer": "Cardamom Planters' Association, Santhanpara",
+       "average": "2719.43",
+       "max": "3199.00",
+       "min": "2565.00",
+       "lots": "109",
+       "sold_kg": "21814.1",
+       "arrived_kg": "23558.8"
+      },
+      {
+       "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
+       "average": "2766.34",
+       "max": "3251.00",
+       "min": "2502.00",
+       "lots": "232",
+       "sold_kg": "64625.3",
+       "arrived_kg": "67547.7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coffee",
+   "source": {
+    "name": "Coffee Board",
+    "url": "https://coffeeboard.gov.in/Market_Info.aspx"
+   },
+   "checked_at": "2026-12-02T16:19:54Z",
+   "status": "fresh",
+   "last_success_at": "2026-12-02T16:19:54Z",
+   "error": null,
+   "groups": [
+    {
+     "id": "icta_auction",
+     "market": "ICTA auction (national)",
+     "unit": "INR per kg",
+     "price_date": "2026-11-26",
+     "rows": [
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "AA",
+       "crop_year": "26-27",
+       "price": "710.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "PB",
+       "crop_year": "26-27",
+       "price": "655.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "A",
+       "crop_year": "26-27",
+       "price": "690.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "B",
+       "crop_year": "26-27",
+       "price": "657.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "AA",
+       "crop_year": "25-26",
+       "price": "605.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "PB",
+       "crop_year": "25-26",
+       "price": "588.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "A",
+       "crop_year": "25-26",
+       "price": "587.50"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "B",
+       "crop_year": "25-26",
+       "price": "540.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "C",
+       "crop_year": "25-26",
+       "price": "500.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "BBB",
+       "crop_year": "25-26",
+       "price": "368.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Cherry",
+       "grade": "PB",
+       "crop_year": "25-26",
+       "price": "470.00"
+      },
+      {
+       "species": "Robusta",
+       "form": "Cherry",
+       "grade": "BBB",
+       "crop_year": "25-26",
+       "price": "325.00"
+      }
+     ]
+    },
+    {
+     "id": "raw_karnataka",
+     "market": "Karnataka",
+     "unit": "INR per 50 kg",
+     "price_date": "2026-12-01",
+     "rows": [
+      {
+       "form": "Arabica Parchment",
+       "low": "21800",
+       "high": "22250"
+      },
+      {
+       "form": "Arabica Cherry",
+       "low": "10500",
+       "high": "12000"
+      },
+      {
+       "form": "Robusta Parchment",
+       "low": "16000",
+       "high": "16700"
+      },
+      {
+       "form": "Robusta Cherry",
+       "low": "9250",
+       "high": "10000"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
