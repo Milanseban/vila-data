@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "d4b83206-4219-4cf5-b413-f03f60c7aec1",
- "computed_at": "2026-12-02T20:16:11.422Z",
+ "snapshot_id": "e733c83e-72d1-4b76-9d86-498b173b46b7",
+ "computed_at": "2026-12-02T21:02:59.735Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-02T20:16:11.000Z",
-   "fetched_at": "2026-12-02T20:16:11.000Z",
+   "checked_at": "2026-12-02T21:02:59.000Z",
+   "fetched_at": "2026-12-02T21:02:59.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -22,12 +22,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Pepper prices supplied by IPSTA via Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
-   "checked_at": "2026-12-02T20:16:11.000Z",
-   "fetched_at": "2026-12-02T20:16:11.000Z",
+   "checked_at": "2026-12-02T21:02:59.000Z",
+   "fetched_at": "2026-12-02T21:02:59.000Z",
    "health": {
     "state": "not_updating",
     "reason": "fetch_failed",
-    "since": "2026-12-02T20:16:11.000Z"
+    "since": "2026-12-02T21:02:59.000Z"
+   }
+  },
+  {
+   "source_id": "cardamom_indianspices_eauction",
+   "display_name": "Spices Board e-auction",
+   "publisher_name": "Spices Board India",
+   "attribution": "Small cardamom e-auction prices from Spices Board India",
+   "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
+   "checked_at": "2026-12-02T21:02:59.000Z",
+   "fetched_at": "2026-12-02T21:02:59.000Z",
+   "health": {
+    "state": "healthy",
+    "reason": "no_publication_expected"
    }
   },
   {
@@ -36,8 +49,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-02T20:16:11.000Z",
-   "fetched_at": "2026-12-02T20:16:11.000Z",
+   "checked_at": "2026-12-02T21:02:59.000Z",
+   "fetched_at": "2026-12-02T21:02:59.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -47,16 +60,9 @@
  "data_status": "partial",
  "issues": [
   {
-   "code": "publication_unavailable",
-   "scope": "crop",
-   "occurred_at": "2026-12-02T20:16:11.422Z",
-   "retryable": true,
-   "crop": "cardamom"
-  },
-  {
    "code": "fetch_failed",
    "scope": "source",
-   "occurred_at": "2026-12-02T20:16:11.000Z",
+   "occurred_at": "2026-12-02T21:02:59.000Z",
    "retryable": true,
    "source_id": "pepper_indianspices"
   }
@@ -111,6 +117,35 @@
     "status": "not_applicable"
    },
    "last_valid_price_date": "2026-11-21"
+  },
+  {
+   "crop": "cardamom",
+   "form": "small_cardamom",
+   "grade": "not_applicable",
+   "market": "e_auction",
+   "unit": "per_kg",
+   "source_id": "cardamom_indianspices_eauction",
+   "availability": {
+    "state": "priced",
+    "tier": "neutral",
+    "reason": "expected_gap",
+    "age": {
+     "value": 1,
+     "unit": "scheduled_auction"
+    }
+   },
+   "next_expected_event": {
+    "status": "not_applicable"
+   },
+   "value_kind": "point",
+   "price": "2766.34",
+   "price_date": "2026-12-02",
+   "currency": "INR",
+   "auction_id": "2026-12-02-south-indian-green-cardamom-company-ltd-kochi",
+   "comparison": {
+    "status": "unavailable",
+    "reason": "no_previous_published_price"
+   }
   },
   {
    "crop": "coffee",
