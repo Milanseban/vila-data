@@ -1,0 +1,248 @@
+{
+ "key": "sample",
+ "queries": {
+  "current/state.keyword": {
+   "records": 0,
+   "markets": {}
+  },
+  "current/state": {
+   "records": 0,
+   "markets": {}
+  },
+  "history/State": {
+   "records": 0,
+   "markets": {}
+  },
+  "history/last-30-days": {
+   "records": 0,
+   "markets": {}
+  }
+ },
+ "calls": [
+  {
+   "reach": "https://api.data.gov.in/",
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "reach": "https://data.gov.in/",
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "reach": "https://agmarknet.gov.in/",
+   "status": 403
+  },
+  {
+   "resource": "9ef84268-d588-465a-a308-a864a43d0070",
+   "params": {
+    "format": "json",
+    "filters[state.keyword]": "Kerala",
+    "filters[commodity]": "Black pepper",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "resource": "9ef84268-d588-465a-a308-a864a43d0070",
+   "params": {
+    "format": "json",
+    "filters[state]": "Kerala",
+    "filters[commodity]": "Black pepper",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "01/12/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "30/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "29/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "28/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "27/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "26/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "25/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "24/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "23/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "22/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "21/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "20/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "19/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "18/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  },
+  {
+   "resource": "35985678-0d79-46b4-9ed6-6f13308a1d24",
+   "params": {
+    "format": "json",
+    "filters[State]": "Kerala",
+    "filters[Commodity]": "Black pepper",
+    "filters[Arrival_Date]": "17/11/2026",
+    "limit": 10,
+    "offset": 0
+   },
+   "error": "ConnectTimeout: timed out"
+  }
+ ]
+}
