@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "e733c83e-72d1-4b76-9d86-498b173b46b7",
- "computed_at": "2026-12-02T21:02:59.735Z",
+ "snapshot_id": "65c41f55-655a-4cda-ba32-101529d18038",
+ "computed_at": "2026-12-03T05:08:05.256Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-02T21:02:59.000Z",
-   "fetched_at": "2026-12-02T21:02:59.000Z",
+   "checked_at": "2026-12-03T05:08:05.000Z",
+   "fetched_at": "2026-12-03T05:08:05.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -22,12 +22,12 @@
    "publisher_name": "Spices Board India",
    "attribution": "Pepper prices supplied by IPSTA via Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
-   "checked_at": "2026-12-02T21:02:59.000Z",
-   "fetched_at": "2026-12-02T21:02:59.000Z",
+   "checked_at": "2026-12-03T05:08:05.000Z",
+   "fetched_at": "2026-12-03T05:08:05.000Z",
    "health": {
     "state": "not_updating",
     "reason": "fetch_failed",
-    "since": "2026-12-02T21:02:59.000Z"
+    "since": "2026-12-03T05:08:05.000Z"
    }
   },
   {
@@ -36,8 +36,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-02T21:02:59.000Z",
-   "fetched_at": "2026-12-02T21:02:59.000Z",
+   "checked_at": "2026-12-03T05:08:05.000Z",
+   "fetched_at": "2026-12-03T05:08:05.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -49,8 +49,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-02T21:02:59.000Z",
-   "fetched_at": "2026-12-02T21:02:59.000Z",
+   "checked_at": "2026-12-03T05:08:05.000Z",
+   "fetched_at": "2026-12-03T05:08:05.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -62,7 +62,7 @@
   {
    "code": "fetch_failed",
    "scope": "source",
-   "occurred_at": "2026-12-02T21:02:59.000Z",
+   "occurred_at": "2026-12-03T05:08:05.000Z",
    "retryable": true,
    "source_id": "pepper_indianspices"
   }

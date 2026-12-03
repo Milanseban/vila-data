@@ -1,0 +1,72 @@
+{
+ "proposal_version": "0.2.0-proposed",
+ "screen_id": "2g-live",
+ "snapshot_id": "65c41f55-655a-4cda-ba32-101529d18038",
+ "computed_at": "2026-12-03T05:08:05.256Z",
+ "current": {
+  "crop": "cardamom",
+  "form": "small_cardamom",
+  "grade": "not_applicable",
+  "market": "e_auction",
+  "unit": "per_kg",
+  "source_id": "cardamom_indianspices_eauction",
+  "availability": {
+   "state": "priced",
+   "tier": "neutral",
+   "reason": "expected_gap",
+   "age": {
+    "value": 1,
+    "unit": "scheduled_auction"
+   }
+  },
+  "next_expected_event": {
+   "status": "not_applicable"
+  },
+  "value_kind": "point",
+  "price": "2766.34",
+  "price_date": "2026-12-02",
+  "currency": "INR",
+  "auction_id": "2026-12-02-south-indian-green-cardamom-company-ltd-kochi",
+  "comparison": {
+   "status": "unavailable",
+   "reason": "no_previous_published_price"
+  }
+ },
+ "sources": [
+  {
+   "source_id": "cardamom_indianspices_eauction",
+   "display_name": "Spices Board e-auction",
+   "publisher_name": "Spices Board India",
+   "attribution": "Small cardamom e-auction prices from Spices Board India",
+   "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
+   "checked_at": "2026-12-03T05:08:05.000Z",
+   "fetched_at": "2026-12-03T05:08:05.000Z",
+   "health": {
+    "state": "healthy",
+    "reason": "no_publication_expected"
+   }
+  }
+ ],
+ "auction_date": "2026-12-02",
+ "headline_auction_id": "2026-12-02-south-indian-green-cardamom-company-ltd-kochi",
+ "auctions": [
+  {
+   "auctioneer": "Cardamom Planters' Association, Santhanpara",
+   "average": "2719.43",
+   "max": "3199.00",
+   "min": "2565.00",
+   "lots": "109",
+   "sold_kg": "21814.1",
+   "arrived_kg": "23558.8"
+  },
+  {
+   "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
+   "average": "2766.34",
+   "max": "3251.00",
+   "min": "2502.00",
+   "lots": "232",
+   "sold_kg": "64625.3",
+   "arrived_kg": "67547.7"
+  }
+ ]
+}
