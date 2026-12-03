@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T09:15:40Z",
+ "generated_at": "2026-12-03T12:42:16Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,28 +8,28 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-03T09:15:40Z",
+   "checked_at": "2026-12-03T12:42:16Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T09:15:40Z",
+   "last_success_at": "2026-12-03T12:42:16Z",
    "error": null,
    "groups": [
     {
      "id": "kottayam",
      "market": "Kottayam",
      "unit": "INR per 100 kg",
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-03",
      "rows": [
       {
        "grade": "RSS4",
-       "price": "27500.0"
+       "price": "27700.0"
       },
       {
        "grade": "RSS5",
-       "price": "27000.0"
+       "price": "27200.0"
       },
       {
        "grade": "ISNR20",
-       "price": "25200.0"
+       "price": "25400.0"
       },
       {
        "grade": "Latex(60%)",
@@ -41,15 +41,15 @@
      "id": "kochi",
      "market": "Kochi",
      "unit": "INR per 100 kg",
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-03",
      "rows": [
       {
        "grade": "RSS4",
-       "price": "27500.0"
+       "price": "27700.0"
       },
       {
        "grade": "RSS5",
-       "price": "27000.0"
+       "price": "27200.0"
       }
      ]
     }
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-03T09:15:40Z",
+   "checked_at": "2026-12-03T12:42:16Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T09:15:40Z",
+   "last_success_at": "2026-12-03T12:42:16Z",
    "error": null,
    "groups": [
     {
@@ -81,11 +81,27 @@
        "polled_at_ist": "16:28"
       }
      ]
+    },
+    {
+     "id": "cochin",
+     "market": "Cochin",
+     "unit": "INR per kg",
+     "price_date": "2026-12-02",
+     "via": "daily_page",
+     "report_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
+     "rows": [
+      {
+       "grade": "Garbled",
+       "price": "762.00"
+      },
+      {
+       "grade": "Ungarbled",
+       "price": "742.00"
+      }
+     ]
     }
    ],
-   "source_notes": [
-    "ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []"
-   ]
+   "source_notes": null
   },
   {
    "id": "cardamom",
@@ -93,34 +109,25 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-03T09:15:40Z",
+   "checked_at": "2026-12-03T12:42:16Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T09:15:40Z",
+   "last_success_at": "2026-12-03T12:42:16Z",
    "error": null,
    "groups": [
     {
      "id": "small_cardamom_auctions",
      "market": "e-auction",
      "unit": "INR per kg",
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-03",
      "rows": [
       {
-       "auctioneer": "Cardamom Planters' Association, Santhanpara",
-       "average": "2719.43",
-       "max": "3199.00",
-       "min": "2565.00",
-       "lots": "109",
-       "sold_kg": "21814.1",
-       "arrived_kg": "23558.8"
-      },
-      {
-       "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
-       "average": "2766.34",
-       "max": "3251.00",
-       "min": "2502.00",
-       "lots": "232",
-       "sold_kg": "64625.3",
-       "arrived_kg": "67547.7"
+       "auctioneer": "Green House Cardamom Mktg.India Pvt. Ltd",
+       "average": "2815.4",
+       "max": "3206.00",
+       "min": "2299.00",
+       "lots": "245",
+       "sold_kg": "60358.3",
+       "arrived_kg": "63524.1"
       }
      ]
     }
@@ -132,9 +139,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-03T09:15:40Z",
+   "checked_at": "2026-12-03T12:42:16Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T09:15:40Z",
+   "last_success_at": "2026-12-03T12:42:16Z",
    "error": null,
    "groups": [
     {
