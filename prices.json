@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T05:08:05Z",
+ "generated_at": "2026-12-03T09:15:40Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-03T05:08:05Z",
+   "checked_at": "2026-12-03T09:15:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T05:08:05Z",
+   "last_success_at": "2026-12-03T09:15:40Z",
    "error": null,
    "groups": [
     {
@@ -59,34 +59,33 @@
   {
    "id": "pepper",
    "source": {
-    "name": "Spices Board (IPSTA)",
+    "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-03T05:08:05Z",
-   "error": "PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []",
-   "last_success_at": null,
-   "status": "stale",
+   "checked_at": "2026-12-03T09:15:40Z",
+   "status": "fresh",
+   "last_success_at": "2026-12-03T09:15:40Z",
+   "error": null,
    "groups": [
     {
-     "id": "cochin",
-     "market": "Cochin",
+     "id": "ncdex_kochi",
+     "market": "Kochi",
      "unit": "INR per kg",
-     "price_date": "2026-11-21",
-     "via": "weekly_report",
-     "report_url": "https://www.indianspices.com/sites/default/files/21.11.2026%20SPICEMARKET.pdf",
+     "price_date": "2026-12-02",
+     "via": "ncdex_spot_csv",
+     "report_url": "https://www.ncdex.com/markets/spotprices",
      "rows": [
       {
-       "grade": "Garbled",
-       "price": "775"
-      },
-      {
-       "grade": "Ungarbled",
-       "price": "755"
+       "grade": "Spot",
+       "price": "764.80",
+       "polled_at_ist": "16:28"
       }
      ]
     }
    ],
-   "publisher_note": null
+   "source_notes": [
+    "ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []"
+   ]
   },
   {
    "id": "cardamom",
@@ -94,9 +93,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-03T05:08:05Z",
+   "checked_at": "2026-12-03T09:15:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T05:08:05Z",
+   "last_success_at": "2026-12-03T09:15:40Z",
    "error": null,
    "groups": [
     {
@@ -133,9 +132,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-03T05:08:05Z",
+   "checked_at": "2026-12-03T09:15:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T05:08:05Z",
+   "last_success_at": "2026-12-03T09:15:40Z",
    "error": null,
    "groups": [
     {
@@ -234,12 +233,12 @@
      "id": "raw_karnataka",
      "market": "Karnataka",
      "unit": "INR per 50 kg",
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-02",
      "rows": [
       {
        "form": "Arabica Parchment",
-       "low": "21800",
-       "high": "22250"
+       "low": "21300",
+       "high": "22000"
       },
       {
        "form": "Arabica Cherry",
@@ -249,7 +248,7 @@
       {
        "form": "Robusta Parchment",
        "low": "16000",
-       "high": "16700"
+       "high": "16500"
       },
       {
        "form": "Robusta Cherry",

@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "65c41f55-655a-4cda-ba32-101529d18038",
- "computed_at": "2026-12-03T05:08:05.256Z",
+ "snapshot_id": "2ecd5253-1692-481f-bca8-85885b03311b",
+ "computed_at": "2026-12-03T09:15:40.187Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,25 +9,24 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-03T05:08:05.000Z",
-   "fetched_at": "2026-12-03T05:08:05.000Z",
+   "checked_at": "2026-12-03T09:15:40.000Z",
+   "fetched_at": "2026-12-03T09:15:40.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
    }
   },
   {
-   "source_id": "pepper_indianspices",
-   "display_name": "IPSTA via Spices Board",
-   "publisher_name": "Spices Board India",
-   "attribution": "Pepper prices supplied by IPSTA via Spices Board India",
-   "source_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
-   "checked_at": "2026-12-03T05:08:05.000Z",
-   "fetched_at": "2026-12-03T05:08:05.000Z",
+   "source_id": "pepper_ncdex_spot",
+   "display_name": "NCDEX spot, Kochi",
+   "publisher_name": "NCDEX",
+   "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
+   "source_url": "https://www.ncdex.com/markets/spotprices",
+   "checked_at": "2026-12-03T09:15:40.000Z",
+   "fetched_at": "2026-12-03T09:15:40.000Z",
    "health": {
-    "state": "not_updating",
-    "reason": "fetch_failed",
-    "since": "2026-12-03T05:08:05.000Z"
+    "state": "healthy",
+    "reason": "operating_normally"
    }
   },
   {
@@ -36,8 +35,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-03T05:08:05.000Z",
-   "fetched_at": "2026-12-03T05:08:05.000Z",
+   "checked_at": "2026-12-03T09:15:40.000Z",
+   "fetched_at": "2026-12-03T09:15:40.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -49,24 +48,16 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-03T05:08:05.000Z",
-   "fetched_at": "2026-12-03T05:08:05.000Z",
+   "checked_at": "2026-12-03T09:15:40.000Z",
+   "fetched_at": "2026-12-03T09:15:40.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "data_status": "partial",
- "issues": [
-  {
-   "code": "fetch_failed",
-   "scope": "source",
-   "occurred_at": "2026-12-03T05:08:05.000Z",
-   "retryable": true,
-   "source_id": "pepper_indianspices"
-  }
- ],
+ "data_status": "complete",
+ "issues": [],
  "withdrawn_publications": [],
  "crops": [
   {
@@ -103,20 +94,27 @@
    "grade": "not_applicable",
    "market": "cochin",
    "unit": "per_kg",
-   "source_id": "pepper_indianspices",
+   "source_id": "pepper_ncdex_spot",
    "availability": {
-    "state": "withheld",
-    "tier": "withheld",
-    "reason": "cutoff_exceeded",
+    "state": "priced",
+    "tier": "neutral",
+    "reason": "normal_publication_lag",
     "age": {
-     "value": 12,
+     "value": 1,
      "unit": "calendar_day"
     }
    },
    "next_expected_event": {
     "status": "not_applicable"
    },
-   "last_valid_price_date": "2026-11-21"
+   "value_kind": "point",
+   "price": "764.80",
+   "price_date": "2026-12-02",
+   "currency": "INR",
+   "comparison": {
+    "status": "unavailable",
+    "reason": "no_previous_published_price"
+   }
   },
   {
    "crop": "cardamom",
@@ -157,9 +155,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "normal_publication_lag",
     "age": {
-     "value": 2,
+     "value": 1,
      "unit": "calendar_day"
     }
    },
@@ -169,11 +167,17 @@
    "value_kind": "range",
    "low_price": "9250.00",
    "high_price": "10000.00",
-   "price_date": "2026-12-01",
+   "price_date": "2026-12-02",
    "currency": "INR",
    "comparison": {
-    "status": "unavailable",
-    "reason": "no_previous_published_price"
+    "status": "available",
+    "previous_low_price": "9250.00",
+    "previous_high_price": "10000.00",
+    "previous_price_date": "2026-12-01",
+    "low_absolute_change": "0.00",
+    "high_absolute_change": "0.00",
+    "low_percentage_change": "0.00",
+    "high_percentage_change": "0.00"
    }
   }
  ]
