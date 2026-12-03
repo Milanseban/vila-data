@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T12:42:16Z",
+ "generated_at": "2026-12-03T16:51:13Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-03T12:42:16Z",
+   "checked_at": "2026-12-03T16:51:13Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T12:42:16Z",
+   "last_success_at": "2026-12-03T16:51:13Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-03T12:42:16Z",
+   "checked_at": "2026-12-03T16:51:13Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T12:42:16Z",
+   "last_success_at": "2026-12-03T16:51:13Z",
    "error": null,
    "groups": [
     {
@@ -109,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-03T12:42:16Z",
+   "checked_at": "2026-12-03T16:51:13Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T12:42:16Z",
+   "last_success_at": "2026-12-03T16:51:13Z",
    "error": null,
    "groups": [
     {
@@ -128,6 +128,15 @@
        "lots": "245",
        "sold_kg": "60358.3",
        "arrived_kg": "63524.1"
+      },
+      {
+       "auctioneer": "The Kerala Cardamom Processing and Marketing Company Limited, Thekkady",
+       "average": "2737.56",
+       "max": "3213.00",
+       "min": "2502.00",
+       "lots": "290",
+       "sold_kg": "93967.9",
+       "arrived_kg": "103900.5"
       }
      ]
     }
@@ -139,9 +148,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-03T12:42:16Z",
+   "checked_at": "2026-12-03T16:51:13Z",
    "status": "fresh",
-   "last_success_at": "2026-12-03T12:42:16Z",
+   "last_success_at": "2026-12-03T16:51:13Z",
    "error": null,
    "groups": [
     {
