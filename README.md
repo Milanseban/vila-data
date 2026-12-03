@@ -12,7 +12,7 @@ Updated three times a day (about 09:53, 17:23 and 21:53 IST).
 | Crop | Source | Unit |
 |---|---|---|
 | Rubber | Rubber Board, Kottayam and Kochi reference prices | INR per 100 kg |
-| Pepper | Spices Board current market price (IPSTA, Cochin); backup: the same IPSTA series from the Spices Board weekly Spice Market report | INR per kg |
+| Pepper | NCDEX polled spot price, Kochi (history group `ncdex_kochi`); and IPSTA Cochin from the Spices Board current market price page, backed by its weekly Spice Market report (group `cochin`). The two series are kept separate. | INR per kg |
 | Cardamom | Spices Board Small Cardamom e-auctions | INR per kg |
 | Coffee | Coffee Board Daily Coffee Market Report: ICTA auction (national) and Karnataka raw coffee | INR per kg; INR per 50 kg |
 
