@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T12:20:49Z",
+ "generated_at": "2026-12-04T13:54:39Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-04T12:20:49Z",
+   "checked_at": "2026-12-04T13:54:39Z",
    "status": "fresh",
-   "last_success_at": "2026-12-04T12:20:49Z",
+   "last_success_at": "2026-12-04T13:54:39Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-04T12:20:49Z",
+   "checked_at": "2026-12-04T13:54:39Z",
    "status": "fresh",
-   "last_success_at": "2026-12-04T12:20:49Z",
+   "last_success_at": "2026-12-04T13:54:39Z",
    "error": null,
    "groups": [
     {
@@ -93,9 +93,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-04T12:20:49Z",
+   "checked_at": "2026-12-04T13:54:39Z",
    "status": "fresh",
-   "last_success_at": "2026-12-04T12:20:49Z",
+   "last_success_at": "2026-12-04T13:54:39Z",
    "error": null,
    "groups": [
     {
@@ -112,6 +112,15 @@
        "lots": "207",
        "sold_kg": "54985.1",
        "arrived_kg": "55665.6"
+      },
+      {
+       "auctioneer": "IDUKKI MAHILA CARDAMOM PRODUCER COMPANY LIMITED",
+       "average": "2736.41",
+       "max": "3502.00",
+       "min": "2494.00",
+       "lots": "204",
+       "sold_kg": "49820.5",
+       "arrived_kg": "52806.5"
       }
      ]
     }
@@ -123,9 +132,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-04T12:20:49Z",
+   "checked_at": "2026-12-04T13:54:39Z",
    "status": "fresh",
-   "last_success_at": "2026-12-04T12:20:49Z",
+   "last_success_at": "2026-12-04T13:54:39Z",
    "error": null,
    "groups": [
     {
