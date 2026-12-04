@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "bbd2ccb6-38be-414a-84d8-789b0b806d81",
- "computed_at": "2026-12-04T04:20:54.946Z",
+ "snapshot_id": "acba25ef-220b-432b-a1d2-758e0901052a",
+ "computed_at": "2026-12-04T08:57:35.319Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-04T04:20:54.000Z",
-   "fetched_at": "2026-12-04T04:20:54.000Z",
+   "checked_at": "2026-12-04T08:57:35.000Z",
+   "fetched_at": "2026-12-04T08:57:35.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-04T04:20:54.000Z",
-   "fetched_at": "2026-12-04T04:20:54.000Z",
+   "checked_at": "2026-12-04T08:57:35.000Z",
+   "fetched_at": "2026-12-04T08:57:35.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,11 +35,11 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-04T04:20:54.000Z",
-   "fetched_at": "2026-12-04T04:20:54.000Z",
+   "checked_at": "2026-12-04T08:57:35.000Z",
+   "fetched_at": "2026-12-04T08:57:35.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
@@ -48,11 +48,11 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-04T04:20:54.000Z",
-   "fetched_at": "2026-12-04T04:20:54.000Z",
+   "checked_at": "2026-12-04T08:57:35.000Z",
+   "fetched_at": "2026-12-04T08:57:35.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
@@ -132,9 +132,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "scheduled_auction"
     }
    },
@@ -142,16 +142,16 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "2815.40",
-   "price_date": "2026-12-03",
+   "price": "2825.37",
+   "price_date": "2026-12-04",
    "currency": "INR",
-   "auction_id": "2026-12-03-green-house-cardamom-mktg-india-pvt-ltd",
+   "auction_id": "2026-12-04-rns-spices",
    "comparison": {
     "status": "available",
-    "previous_price": "2766.34",
-    "previous_price_date": "2026-12-02",
-    "absolute_change": "49.06",
-    "percentage_change": "1.77"
+    "previous_price": "2815.40",
+    "previous_price_date": "2026-12-03",
+    "absolute_change": "9.97",
+    "percentage_change": "0.35"
    }
   },
   {
@@ -164,9 +164,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "normal_publication_lag",
     "age": {
-     "value": 2,
+     "value": 1,
      "unit": "calendar_day"
     }
    },
@@ -174,18 +174,18 @@
     "status": "not_applicable"
    },
    "value_kind": "range",
-   "low_price": "9250.00",
+   "low_price": "9100.00",
    "high_price": "10000.00",
-   "price_date": "2026-12-02",
+   "price_date": "2026-12-03",
    "currency": "INR",
    "comparison": {
     "status": "available",
     "previous_low_price": "9250.00",
     "previous_high_price": "10000.00",
-    "previous_price_date": "2026-12-01",
-    "low_absolute_change": "0.00",
+    "previous_price_date": "2026-12-02",
+    "low_absolute_change": "-150.00",
     "high_absolute_change": "0.00",
-    "low_percentage_change": "0.00",
+    "low_percentage_change": "-1.62",
     "high_percentage_change": "0.00"
    }
   }
