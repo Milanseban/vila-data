@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "024e77b1-2fb9-435b-ae65-f3b672701730",
- "computed_at": "2026-12-05T04:20:47.365Z",
+ "snapshot_id": "24f7f14e-c16e-423c-b78a-a56bd5b7d154",
+ "computed_at": "2026-12-05T12:20:40.219Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2825.37",
-  "price_date": "2026-12-04",
+  "price": "2673.06",
+  "price_date": "2026-12-05",
   "currency": "INR",
-  "auction_id": "2026-12-04-rns-spices",
+  "auction_id": "2026-12-05-cardamom-growersforever-private-limited",
   "comparison": {
    "status": "available",
-   "previous_price": "2815.40",
-   "previous_price_date": "2026-12-03",
-   "absolute_change": "9.97",
-   "percentage_change": "0.35"
+   "previous_price": "2825.37",
+   "previous_price_date": "2026-12-04",
+   "absolute_change": "-152.31",
+   "percentage_change": "-5.39"
   }
  },
  "sources": [
@@ -42,25 +42,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-05T04:20:47.000Z",
-   "fetched_at": "2026-12-05T04:20:47.000Z",
+   "checked_at": "2026-12-05T12:20:40.000Z",
+   "fetched_at": "2026-12-05T12:20:40.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-04",
- "headline_auction_id": "2026-12-04-rns-spices",
+ "auction_date": "2026-12-05",
+ "headline_auction_id": "2026-12-05-cardamom-growersforever-private-limited",
  "auctions": [
   {
-   "auctioneer": "RNS SPICES",
-   "average": "2825.37",
-   "max": "3545.00",
-   "min": "2548.00",
-   "lots": "207",
-   "sold_kg": "54985.1",
-   "arrived_kg": "55665.6"
+   "auctioneer": "CARDAMOM GROWERSFOREVER PRIVATE LIMITED",
+   "average": "2673.06",
+   "max": "3052.00",
+   "min": "2308.00",
+   "lots": "140",
+   "sold_kg": "23097.7",
+   "arrived_kg": "24640.3"
   }
  ]
 }

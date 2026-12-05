@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T04:20:47Z",
+ "generated_at": "2026-12-05T12:20:40Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,10 +8,10 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-05T04:20:47Z",
-   "status": "fresh",
+   "checked_at": "2026-12-05T12:20:40Z",
+   "error": "RubberValidationError: Kottayam categories changed: expected ['ISNR20', 'Latex(60%)', 'RSS4', 'RSS5'], found ['RSS4', 'RSS5']",
    "last_success_at": "2026-12-05T04:20:47Z",
-   "error": null,
+   "status": "stale",
    "groups": [
     {
      "id": "kottayam",
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-05T04:20:47Z",
+   "checked_at": "2026-12-05T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-05T04:20:47Z",
+   "last_success_at": "2026-12-05T12:20:40Z",
    "error": null,
    "groups": [
     {
@@ -93,34 +93,25 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-05T04:20:47Z",
+   "checked_at": "2026-12-05T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-05T04:20:47Z",
+   "last_success_at": "2026-12-05T12:20:40Z",
    "error": null,
    "groups": [
     {
      "id": "small_cardamom_auctions",
      "market": "e-auction",
      "unit": "INR per kg",
-     "price_date": "2026-12-04",
+     "price_date": "2026-12-05",
      "rows": [
       {
-       "auctioneer": "RNS SPICES",
-       "average": "2825.37",
-       "max": "3545.00",
-       "min": "2548.00",
-       "lots": "207",
-       "sold_kg": "54985.1",
-       "arrived_kg": "55665.6"
-      },
-      {
-       "auctioneer": "IDUKKI MAHILA CARDAMOM PRODUCER COMPANY LIMITED",
-       "average": "2736.41",
-       "max": "3502.00",
-       "min": "2494.00",
-       "lots": "204",
-       "sold_kg": "49820.5",
-       "arrived_kg": "52806.5"
+       "auctioneer": "CARDAMOM GROWERSFOREVER PRIVATE LIMITED",
+       "average": "2673.06",
+       "max": "3052.00",
+       "min": "2308.00",
+       "lots": "140",
+       "sold_kg": "23097.7",
+       "arrived_kg": "24640.3"
       }
      ]
     }
@@ -132,9 +123,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-05T04:20:47Z",
+   "checked_at": "2026-12-05T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-05T04:20:47Z",
+   "last_success_at": "2026-12-05T12:20:40Z",
    "error": null,
    "groups": [
     {
