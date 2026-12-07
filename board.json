@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "5916a457-6aa4-4226-93c7-f53a0ed2b25d",
- "computed_at": "2026-12-07T15:33:40.710Z",
+ "snapshot_id": "b9a1cf22-a961-4875-bef2-af8f3a81eb29",
+ "computed_at": "2026-12-07T16:20:43.926Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-07T15:33:40.000Z",
-   "fetched_at": "2026-12-07T15:33:40.000Z",
+   "checked_at": "2026-12-07T16:20:43.000Z",
+   "fetched_at": "2026-12-07T16:20:43.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -22,12 +22,12 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-07T15:33:40.000Z",
+   "checked_at": "2026-12-07T16:20:43.000Z",
    "fetched_at": "2026-12-05T16:20:49.000Z",
    "health": {
     "state": "not_updating",
     "reason": "fetch_failed",
-    "since": "2026-12-07T15:33:40.000Z"
+    "since": "2026-12-07T16:20:43.000Z"
    }
   },
   {
@@ -36,8 +36,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-07T15:33:40.000Z",
-   "fetched_at": "2026-12-07T15:33:40.000Z",
+   "checked_at": "2026-12-07T16:20:43.000Z",
+   "fetched_at": "2026-12-07T16:20:43.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -49,8 +49,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-07T15:33:40.000Z",
-   "fetched_at": "2026-12-07T15:33:40.000Z",
+   "checked_at": "2026-12-07T16:20:43.000Z",
+   "fetched_at": "2026-12-07T16:20:43.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -62,7 +62,7 @@
   {
    "code": "fetch_failed",
    "scope": "source",
-   "occurred_at": "2026-12-07T15:33:40.000Z",
+   "occurred_at": "2026-12-07T16:20:43.000Z",
    "retryable": true,
    "source_id": "pepper_ncdex_spot"
   }
