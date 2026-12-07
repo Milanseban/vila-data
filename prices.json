@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T12:20:40Z",
+ "generated_at": "2026-12-07T15:33:40Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-07T12:20:40Z",
+   "checked_at": "2026-12-07T15:33:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-07T12:20:40Z",
+   "last_success_at": "2026-12-07T15:33:40Z",
    "error": null,
    "groups": [
     {
@@ -62,7 +62,7 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-07T12:20:40Z",
+   "checked_at": "2026-12-07T15:33:40Z",
    "error": "ValueError: ncdex: NcdexSpotError: no PEPPER rows; ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []",
    "last_success_at": "2026-12-05T16:20:49Z",
    "status": "stale",
@@ -91,9 +91,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-07T12:20:40Z",
+   "checked_at": "2026-12-07T15:33:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-07T12:20:40Z",
+   "last_success_at": "2026-12-07T15:33:40Z",
    "error": null,
    "groups": [
     {
@@ -110,6 +110,15 @@
        "lots": "261",
        "sold_kg": "86244.1",
        "arrived_kg": "87787.8"
+      },
+      {
+       "auctioneer": "SOUTH INDIAN CARDAMOM ONLINE AUCTION PRIVATE LIMITED",
+       "average": "2664.99",
+       "max": "3000.00",
+       "min": "2352.00",
+       "lots": "223",
+       "sold_kg": "56771.9",
+       "arrived_kg": "60059.4"
       }
      ]
     }
@@ -121,9 +130,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-07T12:20:40Z",
+   "checked_at": "2026-12-07T15:33:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-07T12:20:40Z",
+   "last_success_at": "2026-12-07T15:33:40Z",
    "error": null,
    "groups": [
     {
