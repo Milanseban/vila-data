@@ -4,10 +4,10 @@ title: Vila privacy policy
 
 # Vila privacy policy
 
-Last updated: 3 December 2026
+Last updated: 7 December 2026
 
 Vila (വില) is an Android app that shows official reference prices for rubber,
-pepper, cardamom and coffee in Kerala. It is made by Milan Sebastian.
+pepper, cardamom and coffee in Kerala. It is made by Emberwright.
 
 ## What Vila collects
 
@@ -18,8 +18,8 @@ contacts, photos or any other personal information.
 ## What Vila stores on your phone
 
 The last set of prices it downloaded, so the app can still show them when you
-are offline. This file stays on your phone and is removed when you uninstall
-the app or clear its storage.
+are offline, and whether you chose Malayalam or English. These stay on your
+phone and are removed when you uninstall the app or clear its storage.
 
 ## Internet use
 
@@ -42,8 +42,8 @@ with a new date.
 
 ## Contact
 
-Questions about this policy: open an issue at
-[github.com/Milanseban/vila-data/issues](https://github.com/Milanseban/vila-data/issues).
+Questions about this policy: email
+[emberwritesolution@gmail.com](mailto:emberwritesolution@gmail.com).
 
 ---
 
@@ -51,7 +51,9 @@ Questions about this policy: open an issue at
 
 വില നിങ്ങളിൽ നിന്ന് ഒരു വിവരവും ശേഖരിക്കുന്നില്ല. അക്കൗണ്ടുകൾ, പരസ്യങ്ങൾ,
 അനലിറ്റിക്സ് എന്നിവ ഇല്ല. ഓഫ്‌ലൈനായി കാണിക്കാൻ, അവസാനം ഡൗൺലോഡ് ചെയ്ത
-വിലകൾ മാത്രം നിങ്ങളുടെ ഫോണിൽ സൂക്ഷിക്കുന്നു. വിലകൾ GitHub-ൽ നിന്നാണ്
+വിലകളും നിങ്ങൾ തിരഞ്ഞെടുത്ത ഭാഷയും മാത്രം നിങ്ങളുടെ ഫോണിൽ സൂക്ഷിക്കുന്നു. വിലകൾ GitHub-ൽ നിന്നാണ്
 ഡൗൺലോഡ് ചെയ്യുന്നത്; ഏതൊരു വെബ്സൈറ്റിനെയും പോലെ GitHub നിങ്ങളുടെ
 ഉപകരണത്തിന്റെ IP വിലാസം പോലുള്ള സാധാരണ സാങ്കേതിക വിവരങ്ങൾ സ്വീകരിക്കുന്നു;
 വില ആ വിവരങ്ങൾ സ്വീകരിക്കുകയോ സൂക്ഷിക്കുകയോ ചെയ്യുന്നില്ല.
+
+ചോദ്യങ്ങൾക്ക്: [emberwritesolution@gmail.com](mailto:emberwritesolution@gmail.com)
