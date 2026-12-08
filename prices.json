@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T00:48:02Z",
+ "generated_at": "2026-12-08T04:20:40Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-08T00:48:02Z",
+   "checked_at": "2026-12-08T04:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T00:48:02Z",
+   "last_success_at": "2026-12-08T04:20:40Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-08T00:48:02Z",
+   "checked_at": "2026-12-08T04:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T00:48:02Z",
+   "last_success_at": "2026-12-08T04:20:40Z",
    "error": null,
    "groups": [
     {
@@ -84,8 +84,7 @@
     }
    ],
    "source_notes": [
-    "ipsta: ConnectTimeout: timed out",
-    "weekly: ConnectTimeout: timed out"
+    "ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []"
    ]
   },
   {
@@ -94,10 +93,10 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-08T00:48:02Z",
-   "error": "ConnectTimeout: timed out",
-   "last_success_at": "2026-12-07T16:20:43Z",
-   "status": "stale",
+   "checked_at": "2026-12-08T04:20:40Z",
+   "status": "fresh",
+   "last_success_at": "2026-12-08T04:20:40Z",
+   "error": null,
    "groups": [
     {
      "id": "small_cardamom_auctions",
@@ -125,8 +124,7 @@
       }
      ]
     }
-   ],
-   "publisher_note": null
+   ]
   },
   {
    "id": "coffee",
@@ -134,9 +132,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-08T00:48:02Z",
+   "checked_at": "2026-12-08T04:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T00:48:02Z",
+   "last_success_at": "2026-12-08T04:20:40Z",
    "error": null,
    "groups": [
     {
