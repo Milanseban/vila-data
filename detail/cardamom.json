@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "a8826b45-962a-4301-97ed-112cfedc3b06",
- "computed_at": "2026-12-08T05:09:54.722Z",
+ "snapshot_id": "42f21661-fd54-43a0-b7c3-342765b3f3ae",
+ "computed_at": "2026-12-08T12:20:51.975Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2741.15",
-  "price_date": "2026-12-07",
+  "price": "2642.98",
+  "price_date": "2026-12-08",
   "currency": "INR",
-  "auction_id": "2026-12-07-sugandhagiri-spices-promoters-traders-pvt-ltd",
+  "auction_id": "2026-12-08-the-cardamom-planters-marketing-co-operative-society-limited",
   "comparison": {
    "status": "available",
-   "previous_price": "2673.06",
-   "previous_price_date": "2026-12-05",
-   "absolute_change": "68.09",
-   "percentage_change": "2.55"
+   "previous_price": "2741.15",
+   "previous_price_date": "2026-12-07",
+   "absolute_change": "-98.17",
+   "percentage_change": "-3.58"
   },
   "sparkline": [
    {
@@ -59,6 +59,11 @@
     "price_date": "2026-12-07",
     "price": "2741.15",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-08",
+    "price": "2642.98",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -69,25 +74,34 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-08T05:09:54.000Z",
-   "fetched_at": "2026-12-08T05:09:54.000Z",
+   "checked_at": "2026-12-08T12:20:51.000Z",
+   "fetched_at": "2026-12-08T12:20:51.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-07",
- "headline_auction_id": "2026-12-07-sugandhagiri-spices-promoters-traders-pvt-ltd",
+ "auction_date": "2026-12-08",
+ "headline_auction_id": "2026-12-08-the-cardamom-planters-marketing-co-operative-society-limited",
  "auctions": [
   {
-   "auctioneer": "SUGANDHAGIRI SPICES PROMOTERS&TRADERS Pvt Ltd",
-   "average": "2741.15",
-   "max": "3652.00",
-   "min": "2082.00",
-   "lots": "261",
-   "sold_kg": "86244.1",
-   "arrived_kg": "87787.8"
+   "auctioneer": "THE CARDAMOM PLANTERS MARKETING CO-OPERATIVE SOCIETY LIMITED",
+   "average": "2642.98",
+   "max": "3230.00",
+   "min": "2356.00",
+   "lots": "274",
+   "sold_kg": "90677.2",
+   "arrived_kg": "92983.3"
+  },
+  {
+   "auctioneer": "CLIMATE NATURAL SPICES PRIVATE LIMITED",
+   "average": "2686.63",
+   "max": "3008.00",
+   "min": "2369.00",
+   "lots": "126",
+   "sold_kg": "23897.3",
+   "arrived_kg": "24236.9"
   }
  ]
 }

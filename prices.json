@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T05:09:54Z",
+ "generated_at": "2026-12-08T12:20:51Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,16 +8,16 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-08T05:09:54Z",
+   "checked_at": "2026-12-08T12:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T05:09:54Z",
+   "last_success_at": "2026-12-08T12:20:51Z",
    "error": null,
    "groups": [
     {
      "id": "kottayam",
      "market": "Kottayam",
      "unit": "INR per 100 kg",
-     "price_date": "2026-12-07",
+     "price_date": "2026-12-08",
      "rows": [
       {
        "grade": "RSS4",
@@ -29,7 +29,7 @@
       },
       {
        "grade": "ISNR20",
-       "price": "25400.0"
+       "price": "25300.0"
       },
       {
        "grade": "Latex(60%)",
@@ -41,7 +41,7 @@
      "id": "kochi",
      "market": "Kochi",
      "unit": "INR per 100 kg",
-     "price_date": "2026-12-07",
+     "price_date": "2026-12-08",
      "rows": [
       {
        "grade": "RSS4",
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-08T05:09:54Z",
+   "checked_at": "2026-12-08T12:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T05:09:54Z",
+   "last_success_at": "2026-12-08T12:20:51Z",
    "error": null,
    "groups": [
     {
@@ -93,34 +93,34 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-08T05:09:54Z",
+   "checked_at": "2026-12-08T12:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T05:09:54Z",
+   "last_success_at": "2026-12-08T12:20:51Z",
    "error": null,
    "groups": [
     {
      "id": "small_cardamom_auctions",
      "market": "e-auction",
      "unit": "INR per kg",
-     "price_date": "2026-12-07",
+     "price_date": "2026-12-08",
      "rows": [
       {
-       "auctioneer": "SUGANDHAGIRI SPICES PROMOTERS&TRADERS Pvt Ltd",
-       "average": "2741.15",
-       "max": "3652.00",
-       "min": "2082.00",
-       "lots": "261",
-       "sold_kg": "86244.1",
-       "arrived_kg": "87787.8"
+       "auctioneer": "THE CARDAMOM PLANTERS MARKETING CO-OPERATIVE SOCIETY LIMITED",
+       "average": "2642.98",
+       "max": "3230.00",
+       "min": "2356.00",
+       "lots": "274",
+       "sold_kg": "90677.2",
+       "arrived_kg": "92983.3"
       },
       {
-       "auctioneer": "SOUTH INDIAN CARDAMOM ONLINE AUCTION PRIVATE LIMITED",
-       "average": "2664.99",
-       "max": "3000.00",
-       "min": "2352.00",
-       "lots": "223",
-       "sold_kg": "56771.9",
-       "arrived_kg": "60059.4"
+       "auctioneer": "CLIMATE NATURAL SPICES PRIVATE LIMITED",
+       "average": "2686.63",
+       "max": "3008.00",
+       "min": "2369.00",
+       "lots": "126",
+       "sold_kg": "23897.3",
+       "arrived_kg": "24236.9"
       }
      ]
     }
@@ -132,9 +132,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-08T05:09:54Z",
+   "checked_at": "2026-12-08T12:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T05:09:54Z",
+   "last_success_at": "2026-12-08T12:20:51Z",
    "error": null,
    "groups": [
     {
@@ -226,7 +226,7 @@
      "id": "raw_karnataka",
      "market": "Karnataka",
      "unit": "INR per 50 kg",
-     "price_date": "2026-12-04",
+     "price_date": "2026-12-07",
      "rows": [
       {
        "form": "Arabica Parchment",
