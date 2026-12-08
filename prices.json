@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T16:20:43Z",
+ "generated_at": "2026-12-08T22:39:04Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-08T16:20:43Z",
+   "checked_at": "2026-12-08T22:39:04Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T16:20:43Z",
+   "last_success_at": "2026-12-08T22:39:04Z",
    "error": null,
    "groups": [
     {
@@ -62,23 +62,23 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-08T16:20:43Z",
+   "checked_at": "2026-12-08T22:39:04Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T16:20:43Z",
+   "last_success_at": "2026-12-08T22:39:04Z",
    "error": null,
    "groups": [
     {
      "id": "ncdex_kochi",
      "market": "Kochi",
      "unit": "INR per kg",
-     "price_date": "2026-12-07",
+     "price_date": "2026-12-08",
      "via": "ncdex_spot_csv",
      "report_url": "https://www.ncdex.com/markets/spotprices",
      "rows": [
       {
        "grade": "Spot",
-       "price": "766.80",
-       "polled_at_ist": "16:03"
+       "price": "763.95",
+       "polled_at_ist": "15:46"
       }
      ]
     }
@@ -93,9 +93,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-08T16:20:43Z",
+   "checked_at": "2026-12-08T22:39:04Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T16:20:43Z",
+   "last_success_at": "2026-12-08T22:39:04Z",
    "error": null,
    "groups": [
     {
@@ -132,9 +132,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-08T16:20:43Z",
+   "checked_at": "2026-12-08T22:39:04Z",
    "status": "fresh",
-   "last_success_at": "2026-12-08T16:20:43Z",
+   "last_success_at": "2026-12-08T22:39:04Z",
    "error": null,
    "groups": [
     {
