@@ -43,7 +43,7 @@ with a new date.
 ## Contact
 
 Questions about this policy: email
-[emberwritesolution@gmail.com](mailto:emberwritesolution@gmail.com).
+[emberwrightsolutions@gmail.com](mailto:emberwrightsolutions@gmail.com).
 
 ---
 
@@ -56,4 +56,4 @@ Questions about this policy: email
 ഉപകരണത്തിന്റെ IP വിലാസം പോലുള്ള സാധാരണ സാങ്കേതിക വിവരങ്ങൾ സ്വീകരിക്കുന്നു;
 വില ആ വിവരങ്ങൾ സ്വീകരിക്കുകയോ സൂക്ഷിക്കുകയോ ചെയ്യുന്നില്ല.
 
-ചോദ്യങ്ങൾക്ക്: [emberwritesolution@gmail.com](mailto:emberwritesolution@gmail.com)
+ചോദ്യങ്ങൾക്ക്: [emberwrightsolutions@gmail.com](mailto:emberwrightsolutions@gmail.com)
