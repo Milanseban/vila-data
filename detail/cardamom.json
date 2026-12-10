@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "b76e6245-7502-45a6-b937-8e83e2a7e533",
- "computed_at": "2026-12-10T06:19:10.793Z",
+ "snapshot_id": "423f511d-b75d-4760-afd0-e7430332227d",
+ "computed_at": "2026-12-10T12:20:41.807Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2684.17",
-  "price_date": "2026-12-09",
+  "price": "2708.88",
+  "price_date": "2026-12-10",
   "currency": "INR",
-  "auction_id": "2026-12-09-spice-more-trading-company-kumily",
+  "auction_id": "2026-12-10-mas-enterprises-vandanmettu",
   "comparison": {
    "status": "available",
-   "previous_price": "2642.98",
-   "previous_price_date": "2026-12-08",
-   "absolute_change": "41.19",
-   "percentage_change": "1.56"
+   "previous_price": "2684.17",
+   "previous_price_date": "2026-12-09",
+   "absolute_change": "24.71",
+   "percentage_change": "0.92"
   },
   "sparkline": [
    {
@@ -69,6 +69,11 @@
     "price_date": "2026-12-09",
     "price": "2684.17",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-10",
+    "price": "2708.88",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -79,25 +84,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-10T06:19:10.000Z",
-   "fetched_at": "2026-12-10T06:19:10.000Z",
+   "checked_at": "2026-12-10T12:20:41.000Z",
+   "fetched_at": "2026-12-10T12:20:41.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-09",
- "headline_auction_id": "2026-12-09-spice-more-trading-company-kumily",
+ "auction_date": "2026-12-10",
+ "headline_auction_id": "2026-12-10-mas-enterprises-vandanmettu",
  "auctions": [
   {
-   "auctioneer": "Spice More Trading Company, Kumily",
-   "average": "2684.17",
-   "max": "3104.00",
-   "min": "2274.00",
-   "lots": "139",
-   "sold_kg": "49624",
-   "arrived_kg": "49865.6"
+   "auctioneer": "Mas Enterprises, Vandanmettu",
+   "average": "2708.88",
+   "max": "3519.00",
+   "min": "2475.00",
+   "lots": "204",
+   "sold_kg": "60495.9",
+   "arrived_kg": "60495.9"
   }
  ]
 }
