@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T12:20:41Z",
+ "generated_at": "2026-12-10T16:20:48Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-10T12:20:41Z",
+   "checked_at": "2026-12-10T16:20:48Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T12:20:41Z",
+   "last_success_at": "2026-12-10T16:20:48Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-10T12:20:41Z",
+   "checked_at": "2026-12-10T16:20:48Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T12:20:41Z",
+   "last_success_at": "2026-12-10T16:20:48Z",
    "error": null,
    "groups": [
     {
@@ -109,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-10T12:20:41Z",
+   "checked_at": "2026-12-10T16:20:48Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T12:20:41Z",
+   "last_success_at": "2026-12-10T16:20:48Z",
    "error": null,
    "groups": [
     {
@@ -128,6 +128,15 @@
        "lots": "204",
        "sold_kg": "60495.9",
        "arrived_kg": "60495.9"
+      },
+      {
+       "auctioneer": "Header Systems (India) Limited, Nedumkandam",
+       "average": "2657.03",
+       "max": "3109.00",
+       "min": "2326.00",
+       "lots": "236",
+       "sold_kg": "65664.5",
+       "arrived_kg": "69402.5"
       }
      ]
     }
@@ -139,9 +148,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-10T12:20:41Z",
+   "checked_at": "2026-12-10T16:20:48Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T12:20:41Z",
+   "last_success_at": "2026-12-10T16:20:48Z",
    "error": null,
    "groups": [
     {
