@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T16:20:48Z",
+ "generated_at": "2026-12-10T19:48:42Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-10T16:20:48Z",
+   "checked_at": "2026-12-10T19:48:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T16:20:48Z",
+   "last_success_at": "2026-12-10T19:48:42Z",
    "error": null,
    "groups": [
     {
@@ -62,23 +62,23 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-10T16:20:48Z",
+   "checked_at": "2026-12-10T19:48:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T16:20:48Z",
+   "last_success_at": "2026-12-10T19:48:42Z",
    "error": null,
    "groups": [
     {
      "id": "ncdex_kochi",
      "market": "Kochi",
      "unit": "INR per kg",
-     "price_date": "2026-12-09",
+     "price_date": "2026-12-10",
      "via": "ncdex_spot_csv",
      "report_url": "https://www.ncdex.com/markets/spotprices",
      "rows": [
       {
        "grade": "Spot",
-       "price": "766.00",
-       "polled_at_ist": "16:22"
+       "price": "768.85",
+       "polled_at_ist": "15:58"
       }
      ]
     },
@@ -109,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-10T16:20:48Z",
+   "checked_at": "2026-12-10T19:48:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T16:20:48Z",
+   "last_success_at": "2026-12-10T19:48:42Z",
    "error": null,
    "groups": [
     {
@@ -148,9 +148,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-10T16:20:48Z",
+   "checked_at": "2026-12-10T19:48:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-10T16:20:48Z",
+   "last_success_at": "2026-12-10T19:48:42Z",
    "error": null,
    "groups": [
     {
