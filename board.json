@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "abfda2cc-31dd-4ed1-ba7f-c89328a51a3d",
- "computed_at": "2026-12-11T08:07:03.438Z",
+ "snapshot_id": "f9703276-b453-44b4-8de2-38b2a7bc14a7",
+ "computed_at": "2026-12-11T12:20:44.618Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,21 +9,21 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-11T08:07:03.000Z",
-   "fetched_at": "2026-12-11T08:07:03.000Z",
+   "checked_at": "2026-12-11T12:20:44.000Z",
+   "fetched_at": "2026-12-11T12:20:44.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
-   "source_id": "pepper_ncdex_spot",
-   "display_name": "NCDEX spot, Kochi",
-   "publisher_name": "NCDEX",
-   "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
-   "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-11T08:07:03.000Z",
-   "fetched_at": "2026-12-11T08:07:03.000Z",
+   "source_id": "pepper_indianspices",
+   "display_name": "IPSTA via Spices Board",
+   "publisher_name": "Spices Board India",
+   "attribution": "Pepper prices supplied by IPSTA via Spices Board India",
+   "source_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
+   "checked_at": "2026-12-11T12:20:44.000Z",
+   "fetched_at": "2026-12-11T12:20:44.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,11 +35,11 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-11T08:07:03.000Z",
-   "fetched_at": "2026-12-11T08:07:03.000Z",
+   "checked_at": "2026-12-11T12:20:44.000Z",
+   "fetched_at": "2026-12-11T12:20:44.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
@@ -48,8 +48,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-11T08:07:03.000Z",
-   "fetched_at": "2026-12-11T08:07:03.000Z",
+   "checked_at": "2026-12-11T12:20:44.000Z",
+   "fetched_at": "2026-12-11T12:20:44.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -70,9 +70,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "working_day"
     }
    },
@@ -80,15 +80,15 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "27900.00",
-   "price_date": "2026-12-10",
+   "price": "27800.00",
+   "price_date": "2026-12-11",
    "currency": "INR",
    "comparison": {
     "status": "available",
     "previous_price": "27900.00",
-    "previous_price_date": "2026-12-09",
-    "absolute_change": "0.00",
-    "percentage_change": "0.00"
+    "previous_price_date": "2026-12-10",
+    "absolute_change": "-100.00",
+    "percentage_change": "-0.36"
    },
    "sparkline": [
     {
@@ -130,6 +130,11 @@
      "price_date": "2026-12-10",
      "price": "27900.00",
      "source_id": "rubber_official_rubberboard"
+    },
+    {
+     "price_date": "2026-12-11",
+     "price": "27800.00",
+     "source_id": "rubber_official_rubberboard"
     }
    ]
   },
@@ -139,13 +144,13 @@
    "grade": "not_applicable",
    "market": "cochin",
    "unit": "per_kg",
-   "source_id": "pepper_ncdex_spot",
+   "source_id": "pepper_indianspices",
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "normal_publication_lag",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "calendar_day"
     }
    },
@@ -153,51 +158,1846 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "768.85",
-   "price_date": "2026-12-10",
+   "price": "746.00",
+   "price_date": "2026-12-11",
    "currency": "INR",
    "comparison": {
     "status": "available",
-    "previous_price": "766.00",
-    "previous_price_date": "2026-12-09",
-    "absolute_change": "2.85",
-    "percentage_change": "0.37"
+    "previous_price": "745.00",
+    "previous_price_date": "2026-12-10",
+    "absolute_change": "1.00",
+    "percentage_change": "0.13"
    },
    "sparkline": [
     {
+     "price_date": "2025-08-30",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-01",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-02",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-03",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-04",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-06",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-08",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-09",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-10",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-11",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-12",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-13",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-15",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-16",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-17",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-18",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-19",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-20",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-22",
+     "price": "685.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-23",
+     "price": "684.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-24",
+     "price": "682.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-25",
+     "price": "679.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-26",
+     "price": "676.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-27",
+     "price": "674.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-29",
+     "price": "674.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-09-30",
+     "price": "675.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-01",
+     "price": "676.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-03",
+     "price": "678.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-04",
+     "price": "679.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-06",
+     "price": "681.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-07",
+     "price": "681.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-08",
+     "price": "682.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-09",
+     "price": "683.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-10",
+     "price": "683.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-11",
+     "price": "684.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-13",
+     "price": "685.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-14",
+     "price": "686.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-15",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-16",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-17",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-20",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-21",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-22",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-23",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-24",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-25",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-27",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-28",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-29",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-30",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-10-31",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-01",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-10",
+     "price": "680.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-11",
+     "price": "680.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-12",
+     "price": "682.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-13",
+     "price": "683.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-14",
+     "price": "684.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-15",
+     "price": "685.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-17",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-18",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-19",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-20",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-21",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-22",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-24",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-25",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-26",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-27",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-28",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-11-29",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-01",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-02",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-03",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-04",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-05",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-06",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-08",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-09",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-10",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-11",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-12",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-13",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-15",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-16",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-17",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-18",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-19",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-20",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-22",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-23",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-24",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-26",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-27",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-29",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-30",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2025-12-31",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-01",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-02",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-03",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-05",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-06",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-07",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-08",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-09",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-10",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-12",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-13",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-14",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-15",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-16",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-17",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-19",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-20",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-21",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-22",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-23",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-24",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-27",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-29",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-30",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-01-31",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-02",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-03",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-04",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-05",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-06",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-07",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-09",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-10",
+     "price": "706.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-11",
+     "price": "708.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-12",
+     "price": "709.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-13",
+     "price": "709.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-14",
+     "price": "708.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-16",
+     "price": "706.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-17",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-18",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-19",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-20",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-21",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-23",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-24",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-25",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-26",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-27",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-02-28",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-02",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-03",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-04",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-05",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-06",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-07",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-09",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-10",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-11",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-12",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-13",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-14",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-16",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-17",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-18",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-19",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-21",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-23",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-24",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-25",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-26",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-27",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-28",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-30",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-03-31",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-01",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-02",
+     "price": "687.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-04",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-06",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-07",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-08",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-10",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-11",
+     "price": "706.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-13",
+     "price": "708.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-14",
+     "price": "707.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-16",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-17",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-18",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-20",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-21",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-22",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-23",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-24",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-25",
+     "price": "705.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-27",
+     "price": "707.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-28",
+     "price": "707.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-29",
+     "price": "706.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-04-30",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-02",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-04",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-05",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-06",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-07",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-08",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-09",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-11",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-12",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-13",
+     "price": "705.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-14",
+     "price": "708.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-15",
+     "price": "708.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-16",
+     "price": "707.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-18",
+     "price": "706.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-19",
+     "price": "705.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-20",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-21",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-22",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-23",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-25",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-26",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-29",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-05-30",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-01",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-02",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-03",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-04",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-05",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-06",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-08",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-09",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-10",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-11",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-12",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-13",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-15",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-16",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-17",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-18",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-19",
+     "price": "691.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-20",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-22",
+     "price": "693.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-23",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-24",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-25",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-26",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-27",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-29",
+     "price": "705.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-06-30",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-01",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-02",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-03",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-04",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-06",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-07",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-08",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-09",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-10",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-11",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-13",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-14",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-15",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-16",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-17",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-18",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-20",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-21",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-22",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-23",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-24",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-25",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-27",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-28",
+     "price": "696.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-29",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-30",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-07-31",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-01",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-03",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-04",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-05",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-06",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-07",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-08",
+     "price": "694.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-10",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-11",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-12",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-13",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-14",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-17",
+     "price": "688.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-18",
+     "price": "689.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-19",
+     "price": "690.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-20",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-21",
+     "price": "692.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-22",
+     "price": "695.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-24",
+     "price": "697.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-25",
+     "price": "698.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-27",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-28",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-29",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-08-31",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-01",
+     "price": "700.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-02",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-03",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-04",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-05",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-07",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-08",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-09",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-10",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-11",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-12",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-14",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-15",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-16",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-17",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-18",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-19",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-21",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-22",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-23",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-24",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-25",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-26",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-28",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-29",
+     "price": "699.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-09-30",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-01",
+     "price": "701.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-03",
+     "price": "702.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-05",
+     "price": "703.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-06",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-07",
+     "price": "704.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-08",
+     "price": "705.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-09",
+     "price": "706.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-10",
+     "price": "707.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-12",
+     "price": "709.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-13",
+     "price": "710.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-14",
+     "price": "711.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-15",
+     "price": "712.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-16",
+     "price": "714.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-17",
+     "price": "715.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-26",
+     "price": "733.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-27",
+     "price": "736.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-28",
+     "price": "738.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-29",
+     "price": "740.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-30",
+     "price": "740.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-10-31",
+     "price": "740.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-02",
+     "price": "738.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-03",
+     "price": "737.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-04",
+     "price": "737.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-05",
+     "price": "737.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-06",
+     "price": "738.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-07",
+     "price": "729.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-09",
+     "price": "742.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-10",
+     "price": "744.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-11",
+     "price": "746.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-12",
+     "price": "748.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-13",
+     "price": "750.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-14",
+     "price": "752.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-16",
+     "price": "753.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-17",
+     "price": "753.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-18",
+     "price": "754.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-19",
+     "price": "755.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-20",
+     "price": "755.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-21",
+     "price": "755.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-23",
+     "price": "755.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-24",
+     "price": "754.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-25",
+     "price": "754.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-26",
+     "price": "750.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-27",
+     "price": "748.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-11-28",
+     "price": "746.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
      "price_date": "2026-12-02",
-     "price": "764.80",
-     "source_id": "pepper_ncdex_spot"
-    },
-    {
-     "price_date": "2026-12-03",
-     "price": "764.60",
-     "source_id": "pepper_ncdex_spot"
-    },
-    {
-     "price_date": "2026-12-04",
-     "price": "766.20",
-     "source_id": "pepper_ncdex_spot"
-    },
-    {
-     "price_date": "2026-12-07",
-     "price": "766.80",
-     "source_id": "pepper_ncdex_spot"
-    },
-    {
-     "price_date": "2026-12-08",
-     "price": "763.95",
-     "source_id": "pepper_ncdex_spot"
-    },
-    {
-     "price_date": "2026-12-09",
-     "price": "766.00",
-     "source_id": "pepper_ncdex_spot"
+     "price": "742.00",
+     "source_id": "pepper_indianspices"
     },
     {
      "price_date": "2026-12-10",
-     "price": "768.85",
-     "source_id": "pepper_ncdex_spot"
+     "price": "745.00",
+     "source_id": "pepper_indianspices"
+    },
+    {
+     "price_date": "2026-12-11",
+     "price": "746.00",
+     "source_id": "pepper_indianspices"
     }
    ]
   },
@@ -211,9 +2011,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "scheduled_auction"
     }
    },
@@ -221,16 +2021,16 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "2708.88",
-   "price_date": "2026-12-10",
+   "price": "2631.39",
+   "price_date": "2026-12-11",
    "currency": "INR",
-   "auction_id": "2026-12-10-mas-enterprises-vandanmettu",
+   "auction_id": "2026-12-11-south-indian-green-cardamom-company-ltd-kochi",
    "comparison": {
     "status": "available",
-    "previous_price": "2684.17",
-    "previous_price_date": "2026-12-09",
-    "absolute_change": "24.71",
-    "percentage_change": "0.92"
+    "previous_price": "2708.88",
+    "previous_price_date": "2026-12-10",
+    "absolute_change": "-77.49",
+    "percentage_change": "-2.86"
    },
    "sparkline": [
     {
@@ -271,6 +2071,11 @@
     {
      "price_date": "2026-12-10",
      "price": "2708.88",
+     "source_id": "cardamom_indianspices_eauction"
+    },
+    {
+     "price_date": "2026-12-11",
+     "price": "2631.39",
      "source_id": "cardamom_indianspices_eauction"
     }
    ]

@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "abfda2cc-31dd-4ed1-ba7f-c89328a51a3d",
- "computed_at": "2026-12-11T08:07:03.438Z",
+ "snapshot_id": "f9703276-b453-44b4-8de2-38b2a7bc14a7",
+ "computed_at": "2026-12-11T12:20:44.618Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2708.88",
-  "price_date": "2026-12-10",
+  "price": "2631.39",
+  "price_date": "2026-12-11",
   "currency": "INR",
-  "auction_id": "2026-12-10-mas-enterprises-vandanmettu",
+  "auction_id": "2026-12-11-south-indian-green-cardamom-company-ltd-kochi",
   "comparison": {
    "status": "available",
-   "previous_price": "2684.17",
-   "previous_price_date": "2026-12-09",
-   "absolute_change": "24.71",
-   "percentage_change": "0.92"
+   "previous_price": "2708.88",
+   "previous_price_date": "2026-12-10",
+   "absolute_change": "-77.49",
+   "percentage_change": "-2.86"
   },
   "sparkline": [
    {
@@ -74,6 +74,11 @@
     "price_date": "2026-12-10",
     "price": "2708.88",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-11",
+    "price": "2631.39",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -84,25 +89,34 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-11T08:07:03.000Z",
-   "fetched_at": "2026-12-11T08:07:03.000Z",
+   "checked_at": "2026-12-11T12:20:44.000Z",
+   "fetched_at": "2026-12-11T12:20:44.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-10",
- "headline_auction_id": "2026-12-10-mas-enterprises-vandanmettu",
+ "auction_date": "2026-12-11",
+ "headline_auction_id": "2026-12-11-south-indian-green-cardamom-company-ltd-kochi",
  "auctions": [
   {
-   "auctioneer": "Mas Enterprises, Vandanmettu",
-   "average": "2708.88",
-   "max": "3519.00",
-   "min": "2475.00",
-   "lots": "204",
-   "sold_kg": "60495.9",
-   "arrived_kg": "60495.9"
+   "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
+   "average": "2631.39",
+   "max": "3313.00",
+   "min": "2408.00",
+   "lots": "181",
+   "sold_kg": "46883",
+   "arrived_kg": "48537.1"
+  },
+  {
+   "auctioneer": "Cardamom Planters' Association, Santhanpara",
+   "average": "2554.88",
+   "max": "2940.00",
+   "min": "2333.00",
+   "lots": "111",
+   "sold_kg": "21006.5",
+   "arrived_kg": "21979.9"
   }
  ]
 }
