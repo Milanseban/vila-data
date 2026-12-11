@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "b04e0344-6474-47d9-ab55-4e8b0a9b576e",
- "computed_at": "2026-12-11T04:47:11.772Z",
+ "snapshot_id": "abfda2cc-31dd-4ed1-ba7f-c89328a51a3d",
+ "computed_at": "2026-12-11T08:07:03.438Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-11T04:47:11.000Z",
-   "fetched_at": "2026-12-11T04:47:11.000Z",
+   "checked_at": "2026-12-11T08:07:03.000Z",
+   "fetched_at": "2026-12-11T08:07:03.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-11T04:47:11.000Z",
-   "fetched_at": "2026-12-11T04:47:11.000Z",
+   "checked_at": "2026-12-11T08:07:03.000Z",
+   "fetched_at": "2026-12-11T08:07:03.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,8 +35,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-11T04:47:11.000Z",
-   "fetched_at": "2026-12-11T04:47:11.000Z",
+   "checked_at": "2026-12-11T08:07:03.000Z",
+   "fetched_at": "2026-12-11T08:07:03.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -48,11 +48,11 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-11T04:47:11.000Z",
-   "fetched_at": "2026-12-11T04:47:11.000Z",
+   "checked_at": "2026-12-11T08:07:03.000Z",
+   "fetched_at": "2026-12-11T08:07:03.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
@@ -285,9 +285,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "normal_publication_lag",
     "age": {
-     "value": 2,
+     "value": 1,
      "unit": "calendar_day"
     }
    },
@@ -297,17 +297,17 @@
    "value_kind": "range",
    "low_price": "8600.00",
    "high_price": "9300.00",
-   "price_date": "2026-12-09",
+   "price_date": "2026-12-10",
    "currency": "INR",
    "comparison": {
     "status": "available",
-    "previous_low_price": "8900.00",
-    "previous_high_price": "9800.00",
-    "previous_price_date": "2026-12-08",
-    "low_absolute_change": "-300.00",
-    "high_absolute_change": "-500.00",
-    "low_percentage_change": "-3.37",
-    "high_percentage_change": "-5.10"
+    "previous_low_price": "8600.00",
+    "previous_high_price": "9300.00",
+    "previous_price_date": "2026-12-09",
+    "low_absolute_change": "0.00",
+    "high_absolute_change": "0.00",
+    "low_percentage_change": "0.00",
+    "high_percentage_change": "0.00"
    }
   }
  ]
