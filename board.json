@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "5e54fbe5-899d-438e-91e8-08c9ae1ff4a0",
- "computed_at": "2026-12-12T08:16:36.490Z",
+ "snapshot_id": "626d0862-5140-4a8c-9675-f908cf58d583",
+ "computed_at": "2026-12-12T12:20:40.113Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-12T08:16:36.000Z",
-   "fetched_at": "2026-12-12T08:16:36.000Z",
+   "checked_at": "2026-12-12T12:20:40.000Z",
+   "fetched_at": "2026-12-12T12:20:40.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-12T08:16:36.000Z",
-   "fetched_at": "2026-12-12T08:16:36.000Z",
+   "checked_at": "2026-12-12T12:20:40.000Z",
+   "fetched_at": "2026-12-12T12:20:40.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,11 +35,11 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-12T08:16:36.000Z",
-   "fetched_at": "2026-12-12T08:16:36.000Z",
+   "checked_at": "2026-12-12T12:20:40.000Z",
+   "fetched_at": "2026-12-12T12:20:40.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
@@ -48,8 +48,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-12T08:16:36.000Z",
-   "fetched_at": "2026-12-12T08:16:36.000Z",
+   "checked_at": "2026-12-12T12:20:40.000Z",
+   "fetched_at": "2026-12-12T12:20:40.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -226,9 +226,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "scheduled_auction"
     }
    },
@@ -236,16 +236,16 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "2631.39",
-   "price_date": "2026-12-11",
+   "price": "2625.66",
+   "price_date": "2026-12-12",
    "currency": "INR",
-   "auction_id": "2026-12-11-south-indian-green-cardamom-company-ltd-kochi",
+   "auction_id": "2026-12-12-the-kerala-cardamom-processing-and-marketing-company-limited-thekkady",
    "comparison": {
     "status": "available",
-    "previous_price": "2708.88",
-    "previous_price_date": "2026-12-10",
-    "absolute_change": "-77.49",
-    "percentage_change": "-2.86"
+    "previous_price": "2631.39",
+    "previous_price_date": "2026-12-11",
+    "absolute_change": "-5.73",
+    "percentage_change": "-0.22"
    },
    "sparkline": [
     {
@@ -291,6 +291,11 @@
     {
      "price_date": "2026-12-11",
      "price": "2631.39",
+     "source_id": "cardamom_indianspices_eauction"
+    },
+    {
+     "price_date": "2026-12-12",
+     "price": "2625.66",
      "source_id": "cardamom_indianspices_eauction"
     }
    ]

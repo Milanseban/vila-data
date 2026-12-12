@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T08:16:36Z",
+ "generated_at": "2026-12-12T12:20:40Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-12T08:16:36Z",
+   "checked_at": "2026-12-12T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-12T08:16:36Z",
+   "last_success_at": "2026-12-12T12:20:40Z",
    "error": null,
    "groups": [
     {
@@ -54,9 +54,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-12T08:16:36Z",
+   "checked_at": "2026-12-12T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-12T08:16:36Z",
+   "last_success_at": "2026-12-12T12:20:40Z",
    "error": null,
    "groups": [
     {
@@ -101,34 +101,25 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-12T08:16:36Z",
+   "checked_at": "2026-12-12T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-12T08:16:36Z",
+   "last_success_at": "2026-12-12T12:20:40Z",
    "error": null,
    "groups": [
     {
      "id": "small_cardamom_auctions",
      "market": "e-auction",
      "unit": "INR per kg",
-     "price_date": "2026-12-11",
+     "price_date": "2026-12-12",
      "rows": [
       {
-       "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
-       "average": "2631.39",
-       "max": "3313.00",
-       "min": "2408.00",
-       "lots": "181",
-       "sold_kg": "46883",
-       "arrived_kg": "48537.1"
-      },
-      {
-       "auctioneer": "Cardamom Planters' Association, Santhanpara",
-       "average": "2554.88",
-       "max": "2940.00",
-       "min": "2333.00",
-       "lots": "111",
-       "sold_kg": "21006.5",
-       "arrived_kg": "21979.9"
+       "auctioneer": "The Kerala Cardamom Processing and Marketing Company Limited, Thekkady",
+       "average": "2625.66",
+       "max": "3115.00",
+       "min": "2274.00",
+       "lots": "286",
+       "sold_kg": "98645.1",
+       "arrived_kg": "101492.3"
       }
      ]
     }
@@ -140,9 +131,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-12T08:16:36Z",
+   "checked_at": "2026-12-12T12:20:40Z",
    "status": "fresh",
-   "last_success_at": "2026-12-12T08:16:36Z",
+   "last_success_at": "2026-12-12T12:20:40Z",
    "error": null,
    "groups": [
     {

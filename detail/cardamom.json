@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "5e54fbe5-899d-438e-91e8-08c9ae1ff4a0",
- "computed_at": "2026-12-12T08:16:36.490Z",
+ "snapshot_id": "626d0862-5140-4a8c-9675-f908cf58d583",
+ "computed_at": "2026-12-12T12:20:40.113Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2631.39",
-  "price_date": "2026-12-11",
+  "price": "2625.66",
+  "price_date": "2026-12-12",
   "currency": "INR",
-  "auction_id": "2026-12-11-south-indian-green-cardamom-company-ltd-kochi",
+  "auction_id": "2026-12-12-the-kerala-cardamom-processing-and-marketing-company-limited-thekkady",
   "comparison": {
    "status": "available",
-   "previous_price": "2708.88",
-   "previous_price_date": "2026-12-10",
-   "absolute_change": "-77.49",
-   "percentage_change": "-2.86"
+   "previous_price": "2631.39",
+   "previous_price_date": "2026-12-11",
+   "absolute_change": "-5.73",
+   "percentage_change": "-0.22"
   },
   "sparkline": [
    {
@@ -79,6 +79,11 @@
     "price_date": "2026-12-11",
     "price": "2631.39",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-12",
+    "price": "2625.66",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -89,34 +94,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-12T08:16:36.000Z",
-   "fetched_at": "2026-12-12T08:16:36.000Z",
+   "checked_at": "2026-12-12T12:20:40.000Z",
+   "fetched_at": "2026-12-12T12:20:40.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-11",
- "headline_auction_id": "2026-12-11-south-indian-green-cardamom-company-ltd-kochi",
+ "auction_date": "2026-12-12",
+ "headline_auction_id": "2026-12-12-the-kerala-cardamom-processing-and-marketing-company-limited-thekkady",
  "auctions": [
   {
-   "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
-   "average": "2631.39",
-   "max": "3313.00",
-   "min": "2408.00",
-   "lots": "181",
-   "sold_kg": "46883",
-   "arrived_kg": "48537.1"
-  },
-  {
-   "auctioneer": "Cardamom Planters' Association, Santhanpara",
-   "average": "2554.88",
-   "max": "2940.00",
-   "min": "2333.00",
-   "lots": "111",
-   "sold_kg": "21006.5",
-   "arrived_kg": "21979.9"
+   "auctioneer": "The Kerala Cardamom Processing and Marketing Company Limited, Thekkady",
+   "average": "2625.66",
+   "max": "3115.00",
+   "min": "2274.00",
+   "lots": "286",
+   "sold_kg": "98645.1",
+   "arrived_kg": "101492.3"
   }
  ]
 }
