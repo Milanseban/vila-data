@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "3d5c2a21-f746-42df-8c66-46c1829bb890",
- "computed_at": "2026-12-12T04:31:24.222Z",
+ "snapshot_id": "5e54fbe5-899d-438e-91e8-08c9ae1ff4a0",
+ "computed_at": "2026-12-12T08:16:36.490Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -89,8 +89,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-12T04:31:24.000Z",
-   "fetched_at": "2026-12-12T04:31:24.000Z",
+   "checked_at": "2026-12-12T08:16:36.000Z",
+   "fetched_at": "2026-12-12T08:16:36.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
