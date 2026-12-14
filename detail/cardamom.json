@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "ec82a98b-bee5-43d3-ad7d-c0b985dcac33",
- "computed_at": "2026-12-14T06:31:54.077Z",
+ "snapshot_id": "85410f8b-1ebc-4fc2-bd8a-48d660f3ff1a",
+ "computed_at": "2026-12-14T12:20:39.312Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2625.66",
-  "price_date": "2026-12-12",
+  "price": "2620.81",
+  "price_date": "2026-12-14",
   "currency": "INR",
-  "auction_id": "2026-12-12-the-kerala-cardamom-processing-and-marketing-company-limited-thekkady",
+  "auction_id": "2026-12-14-rns-spices",
   "comparison": {
    "status": "available",
-   "previous_price": "2631.39",
-   "previous_price_date": "2026-12-11",
-   "absolute_change": "-5.73",
-   "percentage_change": "-0.22"
+   "previous_price": "2625.66",
+   "previous_price_date": "2026-12-12",
+   "absolute_change": "-4.85",
+   "percentage_change": "-0.18"
   },
   "sparkline": [
    {
@@ -84,6 +84,11 @@
     "price_date": "2026-12-12",
     "price": "2625.66",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-14",
+    "price": "2620.81",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -94,25 +99,34 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-14T06:31:54.000Z",
-   "fetched_at": "2026-12-14T06:31:54.000Z",
+   "checked_at": "2026-12-14T12:20:39.000Z",
+   "fetched_at": "2026-12-14T12:20:39.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-12",
- "headline_auction_id": "2026-12-12-the-kerala-cardamom-processing-and-marketing-company-limited-thekkady",
+ "auction_date": "2026-12-14",
+ "headline_auction_id": "2026-12-14-rns-spices",
  "auctions": [
   {
-   "auctioneer": "The Kerala Cardamom Processing and Marketing Company Limited, Thekkady",
-   "average": "2625.66",
-   "max": "3115.00",
-   "min": "2274.00",
-   "lots": "286",
-   "sold_kg": "98645.1",
-   "arrived_kg": "101492.3"
+   "auctioneer": "IDUKKI MAHILA CARDAMOM PRODUCER COMPANY LIMITED",
+   "average": "2591.76",
+   "max": "3795.00",
+   "min": "2310.00",
+   "lots": "153",
+   "sold_kg": "33295.5",
+   "arrived_kg": "34158.3"
+  },
+  {
+   "auctioneer": "RNS SPICES",
+   "average": "2620.81",
+   "max": "3299.00",
+   "min": "2409.00",
+   "lots": "248",
+   "sold_kg": "70370.3",
+   "arrived_kg": "71211.7"
   }
  ]
 }
