@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "2ab27304-5713-4050-b2c5-48d6cde9be4b",
- "computed_at": "2026-12-16T07:43:30.610Z",
+ "snapshot_id": "5772235a-6dde-40f1-a3cf-ff0ef55b1d89",
+ "computed_at": "2026-12-16T12:20:50.019Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2574.50",
-  "price_date": "2026-12-15",
+  "price": "2546.57",
+  "price_date": "2026-12-16",
   "currency": "INR",
-  "auction_id": "2026-12-15-speciality-indian-food-parks-exports-private-limited",
+  "auction_id": "2026-12-16-sugandhagiri-spices-promoters-traders-pvt-ltd",
   "comparison": {
    "status": "available",
-   "previous_price": "2620.81",
-   "previous_price_date": "2026-12-14",
-   "absolute_change": "-46.31",
-   "percentage_change": "-1.77"
+   "previous_price": "2574.50",
+   "previous_price_date": "2026-12-15",
+   "absolute_change": "-27.93",
+   "percentage_change": "-1.08"
   },
   "sparkline": [
    {
@@ -94,6 +94,11 @@
     "price_date": "2026-12-15",
     "price": "2574.50",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-16",
+    "price": "2546.57",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -104,34 +109,34 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-16T07:43:30.000Z",
-   "fetched_at": "2026-12-16T07:43:30.000Z",
+   "checked_at": "2026-12-16T12:20:50.000Z",
+   "fetched_at": "2026-12-16T12:20:50.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-15",
- "headline_auction_id": "2026-12-15-speciality-indian-food-parks-exports-private-limited",
+ "auction_date": "2026-12-16",
+ "headline_auction_id": "2026-12-16-sugandhagiri-spices-promoters-traders-pvt-ltd",
  "auctions": [
   {
-   "auctioneer": "SPECIALITY INDIAN FOOD PARKS EXPORTS PRIVATE LIMITED",
-   "average": "2574.50",
-   "max": "3382.00",
-   "min": "2286.00",
-   "lots": "218",
-   "sold_kg": "68883.3",
-   "arrived_kg": "69884.2"
+   "auctioneer": "SOUTH INDIAN CARDAMOM ONLINE AUCTION PRIVATE LIMITED",
+   "average": "2548.3",
+   "max": "2928.00",
+   "min": "2056.00",
+   "lots": "179",
+   "sold_kg": "43140.1",
+   "arrived_kg": "43796.3"
   },
   {
-   "auctioneer": "CARDAMOM GROWERSFOREVER PRIVATE LIMITED",
-   "average": "2478.89",
-   "max": "2970.00",
-   "min": "2002.00",
-   "lots": "139",
-   "sold_kg": "22264.5",
-   "arrived_kg": "23665.5"
+   "auctioneer": "SUGANDHAGIRI SPICES PROMOTERS&TRADERS Pvt Ltd",
+   "average": "2546.57",
+   "max": "3470.00",
+   "min": "2229.00",
+   "lots": "185",
+   "sold_kg": "62244.9",
+   "arrived_kg": "62244.9"
   }
  ]
 }
