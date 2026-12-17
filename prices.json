@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T11:00:44Z",
+ "generated_at": "2026-12-17T12:20:42Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-17T11:00:44Z",
+   "checked_at": "2026-12-17T12:20:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-17T11:00:44Z",
+   "last_success_at": "2026-12-17T12:20:42Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-17T11:00:44Z",
+   "checked_at": "2026-12-17T12:20:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-17T11:00:44Z",
+   "last_success_at": "2026-12-17T12:20:42Z",
    "error": null,
    "groups": [
     {
@@ -86,17 +86,17 @@
      "id": "cochin",
      "market": "Cochin",
      "unit": "INR per kg",
-     "price_date": "2026-12-16",
+     "price_date": "2026-12-17",
      "via": "daily_page",
      "report_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
      "rows": [
       {
        "grade": "Garbled",
-       "price": "765.00"
+       "price": "762.00"
       },
       {
        "grade": "Ungarbled",
-       "price": "745.00"
+       "price": "742.00"
       }
      ]
     }
@@ -109,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-17T11:00:44Z",
+   "checked_at": "2026-12-17T12:20:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-17T11:00:44Z",
+   "last_success_at": "2026-12-17T12:20:42Z",
    "error": null,
    "groups": [
     {
@@ -139,9 +139,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-17T11:00:44Z",
+   "checked_at": "2026-12-17T12:20:42Z",
    "status": "fresh",
-   "last_success_at": "2026-12-17T11:00:44Z",
+   "last_success_at": "2026-12-17T12:20:42Z",
    "error": null,
    "groups": [
     {
