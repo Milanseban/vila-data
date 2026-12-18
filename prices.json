@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T16:56:16Z",
+ "generated_at": "2026-12-18T20:36:47Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-18T16:56:16Z",
+   "checked_at": "2026-12-18T20:36:47Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T16:56:16Z",
+   "last_success_at": "2026-12-18T20:36:47Z",
    "error": null,
    "groups": [
     {
@@ -62,46 +62,31 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-18T16:56:16Z",
+   "checked_at": "2026-12-18T20:36:47Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T16:56:16Z",
+   "last_success_at": "2026-12-18T20:36:47Z",
    "error": null,
    "groups": [
     {
      "id": "ncdex_kochi",
      "market": "Kochi",
      "unit": "INR per kg",
-     "price_date": "2026-12-17",
+     "price_date": "2026-12-18",
      "via": "ncdex_spot_csv",
      "report_url": "https://www.ncdex.com/markets/spotprices",
      "rows": [
       {
        "grade": "Spot",
-       "price": "758.65",
-       "polled_at_ist": "16:13"
-      }
-     ]
-    },
-    {
-     "id": "cochin",
-     "market": "Cochin",
-     "unit": "INR per kg",
-     "price_date": "2026-12-18",
-     "via": "daily_page",
-     "report_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
-     "rows": [
-      {
-       "grade": "Garbled",
-       "price": "760.00"
-      },
-      {
-       "grade": "Ungarbled",
-       "price": "740.00"
+       "price": "759.95",
+       "polled_at_ist": "16:20"
       }
      ]
     }
    ],
-   "source_notes": null
+   "source_notes": [
+    "ipsta: ConnectTimeout: timed out",
+    "weekly: ConnectTimeout: timed out"
+   ]
   },
   {
    "id": "cardamom",
@@ -109,10 +94,10 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-18T16:56:16Z",
-   "status": "fresh",
+   "checked_at": "2026-12-18T20:36:47Z",
+   "error": "ConnectTimeout: timed out",
    "last_success_at": "2026-12-18T16:56:16Z",
-   "error": null,
+   "status": "stale",
    "groups": [
     {
      "id": "small_cardamom_auctions",
@@ -140,7 +125,8 @@
       }
      ]
     }
-   ]
+   ],
+   "publisher_note": null
   },
   {
    "id": "coffee",
@@ -148,9 +134,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-18T16:56:16Z",
+   "checked_at": "2026-12-18T20:36:47Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T16:56:16Z",
+   "last_success_at": "2026-12-18T20:36:47Z",
    "error": null,
    "groups": [
     {
