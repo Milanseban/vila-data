@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "dc999eaa-4624-41ae-8e39-a6bf560811bc",
- "computed_at": "2026-12-18T04:20:35.986Z",
+ "snapshot_id": "7809551a-f897-4c00-9944-2a241f9dd214",
+ "computed_at": "2026-12-18T10:37:30.093Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,11 +9,11 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-18T04:20:35.000Z",
-   "fetched_at": "2026-12-18T04:20:35.000Z",
+   "checked_at": "2026-12-18T10:37:30.000Z",
+   "fetched_at": "2026-12-18T10:37:30.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-18T04:20:35.000Z",
-   "fetched_at": "2026-12-18T04:20:35.000Z",
+   "checked_at": "2026-12-18T10:37:30.000Z",
+   "fetched_at": "2026-12-18T10:37:30.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,8 +35,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-18T04:20:35.000Z",
-   "fetched_at": "2026-12-18T04:20:35.000Z",
+   "checked_at": "2026-12-18T10:37:30.000Z",
+   "fetched_at": "2026-12-18T10:37:30.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -48,8 +48,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-18T04:20:35.000Z",
-   "fetched_at": "2026-12-18T04:20:35.000Z",
+   "checked_at": "2026-12-18T10:37:30.000Z",
+   "fetched_at": "2026-12-18T10:37:30.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -70,9 +70,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "working_day"
     }
    },
@@ -81,12 +81,12 @@
    },
    "value_kind": "point",
    "price": "27500.00",
-   "price_date": "2026-12-17",
+   "price_date": "2026-12-18",
    "currency": "INR",
    "comparison": {
     "status": "available",
     "previous_price": "27500.00",
-    "previous_price_date": "2026-12-16",
+    "previous_price_date": "2026-12-17",
     "absolute_change": "0.00",
     "percentage_change": "0.00"
    },
@@ -158,6 +158,11 @@
     },
     {
      "price_date": "2026-12-17",
+     "price": "27500.00",
+     "source_id": "rubber_official_rubberboard"
+    },
+    {
+     "price_date": "2026-12-18",
      "price": "27500.00",
      "source_id": "rubber_official_rubberboard"
     }
