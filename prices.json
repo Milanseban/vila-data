@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T10:37:30Z",
+ "generated_at": "2026-12-18T12:20:34Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-18T10:37:30Z",
+   "checked_at": "2026-12-18T12:20:34Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T10:37:30Z",
+   "last_success_at": "2026-12-18T12:20:34Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-18T10:37:30Z",
+   "checked_at": "2026-12-18T12:20:34Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T10:37:30Z",
+   "last_success_at": "2026-12-18T12:20:34Z",
    "error": null,
    "groups": [
     {
@@ -86,17 +86,17 @@
      "id": "cochin",
      "market": "Cochin",
      "unit": "INR per kg",
-     "price_date": "2026-12-17",
+     "price_date": "2026-12-18",
      "via": "daily_page",
      "report_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
      "rows": [
       {
        "grade": "Garbled",
-       "price": "762.00"
+       "price": "760.00"
       },
       {
        "grade": "Ungarbled",
-       "price": "742.00"
+       "price": "740.00"
       }
      ]
     }
@@ -109,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-18T10:37:30Z",
+   "checked_at": "2026-12-18T12:20:34Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T10:37:30Z",
+   "last_success_at": "2026-12-18T12:20:34Z",
    "error": null,
    "groups": [
     {
@@ -148,149 +148,114 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-18T10:37:30Z",
+   "checked_at": "2026-12-18T12:20:34Z",
    "status": "fresh",
-   "last_success_at": "2026-12-18T10:37:30Z",
+   "last_success_at": "2026-12-18T12:20:34Z",
    "error": null,
    "groups": [
     {
      "id": "icta_auction",
      "market": "ICTA auction (national)",
      "unit": "INR per kg",
-     "price_date": "2026-12-10",
+     "price_date": "2026-12-17",
      "rows": [
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "AA",
        "crop_year": "26-27",
-       "price": "732.00"
+       "price": "746.00"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "PB",
        "crop_year": "26-27",
-       "price": "673.00"
+       "price": "626.50"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "A",
        "crop_year": "26-27",
-       "price": "695.00"
+       "price": "658.50"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "B",
        "crop_year": "26-27",
-       "price": "662.00"
+       "price": "664.00"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "C",
        "crop_year": "26-27",
-       "price": "610.00"
+       "price": "522.00"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "BBB",
+       "crop_year": "26-27",
+       "price": "390.40"
+      },
+      {
+       "species": "Arabica",
+       "form": "Plantation",
+       "grade": "AA",
+       "crop_year": "25-26",
+       "price": "560.00"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "PB",
        "crop_year": "25-26",
-       "price": "500.00"
+       "price": "513.00"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "A",
        "crop_year": "25-26",
-       "price": "536.00"
+       "price": "554.50"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
-       "grade": "B",
+       "grade": "BBB",
        "crop_year": "25-26",
-       "price": "500.00"
-      },
-      {
-       "species": "Arabica",
-       "form": "Plantation",
-       "grade": "C",
-       "crop_year": "25-26",
-       "price": "496.00"
+       "price": "320.00"
       },
       {
        "species": "Arabica",
        "form": "Plantation",
        "grade": "AAA",
        "crop_year": "25-26",
-       "price": "606.00"
-      },
-      {
-       "species": "Arabica",
-       "form": "Cherry",
-       "grade": "AA",
-       "crop_year": "25-26",
-       "price": "502.00"
-      },
-      {
-       "species": "Arabica",
-       "form": "Cherry",
-       "grade": "PB",
-       "crop_year": "25-26",
-       "price": "460.00"
-      },
-      {
-       "species": "Arabica",
-       "form": "Cherry",
-       "grade": "A",
-       "crop_year": "25-26",
-       "price": "495.00"
-      },
-      {
-       "species": "Arabica",
-       "form": "Cherry",
-       "grade": "B",
-       "crop_year": "25-26",
-       "price": "455.00"
-      },
-      {
-       "species": "Arabica",
-       "form": "Cherry",
-       "grade": "BBB",
-       "crop_year": "25-26",
-       "price": "326.00"
+       "price": "650.00"
       },
       {
        "species": "Robusta",
        "form": "Parchment",
-       "grade": "AA",
-       "crop_year": "25-26",
-       "price": "420.00"
-      },
-      {
-       "species": "Robusta",
-       "form": "Cherry",
        "grade": "PB",
        "crop_year": "25-26",
-       "price": "336.00"
+       "price": "365.00"
       },
       {
        "species": "Robusta",
        "form": "Cherry",
-       "grade": "C",
+       "grade": "A",
        "crop_year": "25-26",
        "price": "334.00"
       },
       {
        "species": "Robusta",
        "form": "Cherry",
-       "grade": "BBB",
+       "grade": "C",
        "crop_year": "25-26",
-       "price": "323.00"
+       "price": "324.00"
       }
      ]
     },
@@ -298,7 +263,7 @@
      "id": "raw_karnataka",
      "market": "Karnataka",
      "unit": "INR per 50 kg",
-     "price_date": "2026-12-16",
+     "price_date": "2026-12-17",
      "rows": [
       {
        "form": "Arabica Parchment",
