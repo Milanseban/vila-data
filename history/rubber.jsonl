@@ -30,3 +30,5 @@
 {"group": "kochi", "market": "Kochi", "price_date": "2026-12-18", "rows": [{"grade": "RSS4", "price": "27500.0"}, {"grade": "RSS5", "price": "27000.0"}], "unit": "INR per 100 kg"}
 {"group": "kottayam", "market": "Kottayam", "price_date": "2026-12-19", "rows": [{"grade": "RSS4", "price": "27550.0"}, {"grade": "RSS5", "price": "27050.0"}], "unit": "INR per 100 kg"}
 {"group": "kochi", "market": "Kochi", "price_date": "2026-12-19", "rows": [{"grade": "RSS4", "price": "27550.0"}, {"grade": "RSS5", "price": "27050.0"}], "unit": "INR per 100 kg"}
+{"group": "kottayam", "market": "Kottayam", "price_date": "2026-12-21", "rows": [{"grade": "RSS4", "price": "27650.0"}, {"grade": "RSS5", "price": "27150.0"}, {"grade": "ISNR20", "price": "24100.0"}, {"grade": "Latex(60%)", "price": "16485.0"}], "unit": "INR per 100 kg"}
+{"group": "kochi", "market": "Kochi", "price_date": "2026-12-21", "rows": [{"grade": "RSS4", "price": "27650.0"}, {"grade": "RSS5", "price": "27150.0"}], "unit": "INR per 100 kg"}
