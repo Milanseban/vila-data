@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "10f0cb46-3787-4130-87fe-e7c54082ac2d",
- "computed_at": "2026-12-21T20:27:38.714Z",
+ "snapshot_id": "dcf53085-593e-42b6-8e47-ecd7c4a7aebc",
+ "computed_at": "2026-12-21T23:06:01.476Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-21T20:27:38.000Z",
-   "fetched_at": "2026-12-21T20:27:38.000Z",
+   "checked_at": "2026-12-21T23:06:01.000Z",
+   "fetched_at": "2026-12-21T23:06:01.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-21T20:27:38.000Z",
-   "fetched_at": "2026-12-21T20:27:38.000Z",
+   "checked_at": "2026-12-21T23:06:01.000Z",
+   "fetched_at": "2026-12-21T23:06:01.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,8 +35,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-21T20:27:38.000Z",
-   "fetched_at": "2026-12-21T20:27:38.000Z",
+   "checked_at": "2026-12-21T23:06:01.000Z",
+   "fetched_at": "2026-12-21T23:06:01.000Z",
    "health": {
     "state": "not_updating",
     "reason": "cutoff_exceeded",
@@ -49,8 +49,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-21T20:27:38.000Z",
-   "fetched_at": "2026-12-21T20:27:38.000Z",
+   "checked_at": "2026-12-21T23:06:01.000Z",
+   "fetched_at": "2026-12-21T23:06:01.000Z",
    "health": {
     "state": "not_updating",
     "reason": "cutoff_exceeded",
