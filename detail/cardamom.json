@@ -1,0 +1,143 @@
+{
+ "proposal_version": "0.2.0-proposed",
+ "screen_id": "2g-live",
+ "snapshot_id": "f483e4b4-c97e-46de-a85a-7e13440605e3",
+ "computed_at": "2026-12-22T11:43:22.268Z",
+ "current": {
+  "crop": "cardamom",
+  "form": "small_cardamom",
+  "grade": "not_applicable",
+  "market": "e_auction",
+  "unit": "per_kg",
+  "source_id": "cardamom_indianspices_eauction",
+  "availability": {
+   "state": "priced",
+   "tier": "neutral",
+   "reason": "current_publication",
+   "age": {
+    "value": 0,
+    "unit": "scheduled_auction"
+   }
+  },
+  "next_expected_event": {
+   "status": "not_applicable"
+  },
+  "value_kind": "point",
+  "price": "2687.32",
+  "price_date": "2026-12-22",
+  "currency": "INR",
+  "auction_id": "2026-12-22-idukki-dist-traditional-cardamom-producer-company-ltd",
+  "comparison": {
+   "status": "available",
+   "previous_price": "2662.43",
+   "previous_price_date": "2026-12-17",
+   "absolute_change": "24.89",
+   "percentage_change": "0.93"
+  },
+  "sparkline": [
+   {
+    "price_date": "2026-12-02",
+    "price": "2766.34",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-03",
+    "price": "2815.40",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-04",
+    "price": "2825.37",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-05",
+    "price": "2673.06",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-07",
+    "price": "2741.15",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-08",
+    "price": "2642.98",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-09",
+    "price": "2684.17",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-10",
+    "price": "2708.88",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-11",
+    "price": "2631.39",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-12",
+    "price": "2625.66",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-14",
+    "price": "2620.81",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-15",
+    "price": "2574.50",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-16",
+    "price": "2546.57",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-17",
+    "price": "2662.43",
+    "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-22",
+    "price": "2687.32",
+    "source_id": "cardamom_indianspices_eauction"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "source_id": "cardamom_indianspices_eauction",
+   "display_name": "Spices Board e-auction",
+   "publisher_name": "Spices Board India",
+   "attribution": "Small cardamom e-auction prices from Spices Board India",
+   "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
+   "checked_at": "2026-12-22T11:43:22.000Z",
+   "fetched_at": "2026-12-22T11:43:22.000Z",
+   "health": {
+    "state": "healthy",
+    "reason": "operating_normally"
+   }
+  }
+ ],
+ "auction_date": "2026-12-22",
+ "headline_auction_id": "2026-12-22-idukki-dist-traditional-cardamom-producer-company-ltd",
+ "auctions": [
+  {
+   "auctioneer": "IDUKKI Dist.TRADITIONAL CARDAMOM PRODUCER COMPANY Ltd",
+   "average": "2687.32",
+   "max": "3702.00",
+   "min": "2404.00",
+   "lots": "127",
+   "sold_kg": "27908.8",
+   "arrived_kg": "28396.3"
+  }
+ ]
+}
