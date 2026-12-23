@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "26dde59e-fe7c-42bc-abc1-28c95b1c4134",
- "computed_at": "2026-12-23T04:20:35.189Z",
+ "snapshot_id": "a04b866f-537f-4c74-ab20-fa9ca01628a4",
+ "computed_at": "2026-12-23T11:34:31.393Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2687.32",
-  "price_date": "2026-12-22",
+  "price": "2671.48",
+  "price_date": "2026-12-23",
   "currency": "INR",
-  "auction_id": "2026-12-22-idukki-dist-traditional-cardamom-producer-company-ltd",
+  "auction_id": "2026-12-23-header-systems-india-limited-nedumkandam",
   "comparison": {
    "status": "available",
-   "previous_price": "2662.43",
-   "previous_price_date": "2026-12-17",
-   "absolute_change": "24.89",
-   "percentage_change": "0.93"
+   "previous_price": "2687.32",
+   "previous_price_date": "2026-12-22",
+   "absolute_change": "-15.84",
+   "percentage_change": "-0.59"
   },
   "sparkline": [
    {
@@ -109,6 +109,11 @@
     "price_date": "2026-12-22",
     "price": "2687.32",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-23",
+    "price": "2671.48",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -119,25 +124,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-23T04:20:35.000Z",
-   "fetched_at": "2026-12-23T04:20:35.000Z",
+   "checked_at": "2026-12-23T11:34:31.000Z",
+   "fetched_at": "2026-12-23T11:34:31.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-22",
- "headline_auction_id": "2026-12-22-idukki-dist-traditional-cardamom-producer-company-ltd",
+ "auction_date": "2026-12-23",
+ "headline_auction_id": "2026-12-23-header-systems-india-limited-nedumkandam",
  "auctions": [
   {
-   "auctioneer": "IDUKKI Dist.TRADITIONAL CARDAMOM PRODUCER COMPANY Ltd",
-   "average": "2687.32",
-   "max": "3702.00",
-   "min": "2404.00",
-   "lots": "127",
-   "sold_kg": "27908.8",
-   "arrived_kg": "28396.3"
+   "auctioneer": "Header Systems (India) Limited, Nedumkandam",
+   "average": "2671.48",
+   "max": "3142.00",
+   "min": "2306.00",
+   "lots": "158",
+   "sold_kg": "41842.7",
+   "arrived_kg": "43899.2"
   }
  ]
 }
