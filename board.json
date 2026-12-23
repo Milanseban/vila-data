@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "2328b50f-fa7b-48da-9001-bd2f0f93c1e4",
- "computed_at": "2026-12-23T16:20:45.463Z",
+ "snapshot_id": "0763a391-78d3-4b1d-a28a-a55a3d55029f",
+ "computed_at": "2026-12-23T18:13:44.176Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-23T16:20:45.000Z",
-   "fetched_at": "2026-12-23T16:20:45.000Z",
+   "checked_at": "2026-12-23T18:13:44.000Z",
+   "fetched_at": "2026-12-23T18:13:44.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -22,8 +22,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Pepper prices supplied by IPSTA via Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
-   "checked_at": "2026-12-23T16:20:45.000Z",
-   "fetched_at": "2026-12-23T16:20:45.000Z",
+   "checked_at": "2026-12-23T18:13:44.000Z",
+   "fetched_at": "2026-12-23T18:13:44.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,8 +35,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-23T16:20:45.000Z",
-   "fetched_at": "2026-12-23T16:20:45.000Z",
+   "checked_at": "2026-12-23T18:13:44.000Z",
+   "fetched_at": "2026-12-23T18:13:44.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -48,8 +48,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-23T16:20:45.000Z",
-   "fetched_at": "2026-12-23T16:20:45.000Z",
+   "checked_at": "2026-12-23T18:13:44.000Z",
+   "fetched_at": "2026-12-23T18:13:44.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
