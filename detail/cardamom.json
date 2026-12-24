@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "1a283c24-819c-416b-aa9d-5a77ba961c6f",
- "computed_at": "2026-12-24T11:37:32.917Z",
+ "snapshot_id": "08b42892-e9d5-4e1b-abe6-ae1f45b597d9",
+ "computed_at": "2026-12-24T12:20:48.488Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2671.48",
-  "price_date": "2026-12-23",
+  "price": "2640.19",
+  "price_date": "2026-12-24",
   "currency": "INR",
-  "auction_id": "2026-12-23-header-systems-india-limited-nedumkandam",
+  "auction_id": "2026-12-24-cardamom-planters-association-santhanpara",
   "comparison": {
    "status": "available",
-   "previous_price": "2687.32",
-   "previous_price_date": "2026-12-22",
-   "absolute_change": "-15.84",
-   "percentage_change": "-0.59"
+   "previous_price": "2671.48",
+   "previous_price_date": "2026-12-23",
+   "absolute_change": "-31.29",
+   "percentage_change": "-1.17"
   },
   "sparkline": [
    {
@@ -114,6 +114,11 @@
     "price_date": "2026-12-23",
     "price": "2671.48",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-24",
+    "price": "2640.19",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -124,26 +129,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-24T11:37:32.000Z",
-   "fetched_at": "2026-12-24T04:20:41.000Z",
+   "checked_at": "2026-12-24T12:20:48.000Z",
+   "fetched_at": "2026-12-24T12:20:48.000Z",
    "health": {
-    "state": "not_updating",
-    "reason": "fetch_failed",
-    "since": "2026-12-24T11:37:32.000Z"
+    "state": "healthy",
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-23",
- "headline_auction_id": "2026-12-23-header-systems-india-limited-nedumkandam",
+ "auction_date": "2026-12-24",
+ "headline_auction_id": "2026-12-24-cardamom-planters-association-santhanpara",
  "auctions": [
   {
-   "auctioneer": "Header Systems (India) Limited, Nedumkandam",
-   "average": "2671.48",
-   "max": "3142.00",
-   "min": "2306.00",
-   "lots": "158",
-   "sold_kg": "41842.7",
-   "arrived_kg": "43899.2"
+   "auctioneer": "Cardamom Planters' Association, Santhanpara",
+   "average": "2640.19",
+   "max": "3073.00",
+   "min": "2258.00",
+   "lots": "96",
+   "sold_kg": "18340.7",
+   "arrived_kg": "19056.1"
   }
  ]
 }
