@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "d685161d-c465-4541-bbd5-946f51645d6e",
- "computed_at": "2026-12-25T04:20:43.689Z",
+ "snapshot_id": "e42093a8-d25c-4454-959e-ee796e6d24de",
+ "computed_at": "2026-12-25T11:37:15.299Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,8 +9,8 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-25T04:20:43.000Z",
-   "fetched_at": "2026-12-25T04:20:43.000Z",
+   "checked_at": "2026-12-25T11:37:15.000Z",
+   "fetched_at": "2026-12-25T11:37:15.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-25T04:20:43.000Z",
-   "fetched_at": "2026-12-25T04:20:43.000Z",
+   "checked_at": "2026-12-25T11:37:15.000Z",
+   "fetched_at": "2026-12-25T11:37:15.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,8 +35,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-25T04:20:43.000Z",
-   "fetched_at": "2026-12-25T04:20:43.000Z",
+   "checked_at": "2026-12-25T11:37:15.000Z",
+   "fetched_at": "2026-12-25T11:37:15.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
@@ -48,8 +48,8 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-25T04:20:43.000Z",
-   "fetched_at": "2026-12-25T04:20:43.000Z",
+   "checked_at": "2026-12-25T11:37:15.000Z",
+   "fetched_at": "2026-12-25T11:37:15.000Z",
    "health": {
     "state": "healthy",
     "reason": "no_publication_expected"
