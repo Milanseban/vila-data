@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T04:20:37Z",
+ "generated_at": "2026-12-26T11:02:00Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,32 +8,24 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-26T04:20:37Z",
+   "checked_at": "2026-12-26T11:02:00Z",
    "status": "fresh",
-   "last_success_at": "2026-12-26T04:20:37Z",
+   "last_success_at": "2026-12-26T11:02:00Z",
    "error": null,
    "groups": [
     {
      "id": "kottayam",
      "market": "Kottayam",
      "unit": "INR per 100 kg",
-     "price_date": "2026-12-24",
+     "price_date": "2026-12-26",
      "rows": [
       {
        "grade": "RSS4",
-       "price": "27950.0"
+       "price": "28050.0"
       },
       {
        "grade": "RSS5",
-       "price": "27450.0"
-      },
-      {
-       "grade": "ISNR20",
-       "price": "24100.0"
-      },
-      {
-       "grade": "Latex(60%)",
-       "price": "16800.0"
+       "price": "27550.0"
       }
      ]
     },
@@ -41,15 +33,15 @@
      "id": "kochi",
      "market": "Kochi",
      "unit": "INR per 100 kg",
-     "price_date": "2026-12-24",
+     "price_date": "2026-12-26",
      "rows": [
       {
        "grade": "RSS4",
-       "price": "27950.0"
+       "price": "28050.0"
       },
       {
        "grade": "RSS5",
-       "price": "27450.0"
+       "price": "27550.0"
       }
      ]
     }
@@ -62,8 +54,8 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-26T04:20:37Z",
-   "error": "ValueError: ncdex: NcdexSpotError: no PEPPER rows; ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []",
+   "checked_at": "2026-12-26T11:02:00Z",
+   "error": "ValueError: ncdex: NcdexSpotError: no PEPPER rows; ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 1: [{'date': '24-Dec-2026', 'crop': 'Pepper', 'location': 'Cochin', 'state': 'KERALA', 'grade': 'Ungarb",
    "last_success_at": "2026-12-25T17:56:24Z",
    "status": "stale",
    "groups": [
@@ -91,34 +83,25 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-26T04:20:37Z",
+   "checked_at": "2026-12-26T11:02:00Z",
    "status": "fresh",
-   "last_success_at": "2026-12-26T04:20:37Z",
+   "last_success_at": "2026-12-26T11:02:00Z",
    "error": null,
    "groups": [
     {
      "id": "small_cardamom_auctions",
      "market": "e-auction",
      "unit": "INR per kg",
-     "price_date": "2026-12-24",
+     "price_date": "2026-12-26",
      "rows": [
       {
-       "auctioneer": "Cardamom Planters' Association, Santhanpara",
-       "average": "2640.19",
-       "max": "3073.00",
-       "min": "2258.00",
-       "lots": "96",
-       "sold_kg": "18340.7",
-       "arrived_kg": "19056.1"
-      },
-      {
-       "auctioneer": "South Indian Green Cardamom Company Ltd, Kochi",
-       "average": "2702.71",
-       "max": "3194.00",
-       "min": "2389.00",
-       "lots": "168",
-       "sold_kg": "44660.5",
-       "arrived_kg": "44660.5"
+       "auctioneer": "Green House Cardamom Mktg.India Pvt. Ltd",
+       "average": "2876.51",
+       "max": "3309.00",
+       "min": "2456.00",
+       "lots": "165",
+       "sold_kg": "40934",
+       "arrived_kg": "41964.2"
       }
      ]
     }
@@ -130,10 +113,10 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-26T04:20:37Z",
-   "status": "fresh",
+   "checked_at": "2026-12-26T11:02:00Z",
+   "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://coffeeboard.gov.in/Market_Info.aspx'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
    "last_success_at": "2026-12-26T04:20:37Z",
-   "error": null,
+   "status": "stale",
    "groups": [
     {
      "id": "icta_auction",
@@ -276,7 +259,8 @@
       }
      ]
     }
-   ]
+   ],
+   "publisher_note": null
   }
  ]
 }
