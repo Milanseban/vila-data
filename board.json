@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "0d388afa-a20d-4cc0-bbc4-bd6e82c51dfd",
- "computed_at": "2026-12-26T16:59:04.729Z",
+ "snapshot_id": "5808fadb-378c-4f2b-a80a-169aeb18a389",
+ "computed_at": "2026-12-26T20:11:52.588Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,11 +9,11 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-26T16:59:04.000Z",
-   "fetched_at": "2026-12-26T16:59:04.000Z",
+   "checked_at": "2026-12-26T20:11:52.000Z",
+   "fetched_at": "2026-12-26T20:11:52.000Z",
    "health": {
     "state": "healthy",
-    "reason": "operating_normally"
+    "reason": "no_publication_expected"
    }
   },
   {
@@ -22,12 +22,12 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-26T16:59:04.000Z",
+   "checked_at": "2026-12-26T20:11:52.000Z",
    "fetched_at": "2026-12-25T17:56:24.000Z",
    "health": {
     "state": "not_updating",
     "reason": "fetch_failed",
-    "since": "2026-12-26T16:59:04.000Z"
+    "since": "2026-12-26T20:11:52.000Z"
    }
   },
   {
@@ -36,8 +36,8 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-26T16:59:04.000Z",
-   "fetched_at": "2026-12-26T16:59:04.000Z",
+   "checked_at": "2026-12-26T20:11:52.000Z",
+   "fetched_at": "2026-12-26T20:11:52.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -49,12 +49,12 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-26T16:59:04.000Z",
+   "checked_at": "2026-12-26T20:11:52.000Z",
    "fetched_at": "2026-12-26T04:20:37.000Z",
    "health": {
     "state": "not_updating",
     "reason": "fetch_failed",
-    "since": "2026-12-26T16:59:04.000Z"
+    "since": "2026-12-26T20:11:52.000Z"
    }
   }
  ],
@@ -63,14 +63,14 @@
   {
    "code": "fetch_failed",
    "scope": "source",
-   "occurred_at": "2026-12-26T16:59:04.000Z",
+   "occurred_at": "2026-12-26T20:11:52.000Z",
    "retryable": true,
    "source_id": "coffee_board_daily_report"
   },
   {
    "code": "fetch_failed",
    "scope": "source",
-   "occurred_at": "2026-12-26T16:59:04.000Z",
+   "occurred_at": "2026-12-26T20:11:52.000Z",
    "retryable": true,
    "source_id": "pepper_ncdex_spot"
   }
@@ -87,7 +87,7 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "current_publication",
+    "reason": "expected_gap",
     "age": {
      "value": 0,
      "unit": "working_day"
@@ -227,7 +227,7 @@
     "tier": "neutral",
     "reason": "expected_gap",
     "age": {
-     "value": 2,
+     "value": 3,
      "unit": "calendar_day"
     }
    },
@@ -465,32 +465,18 @@
    "unit": "per_50kg",
    "source_id": "coffee_board_daily_report",
    "availability": {
-    "state": "priced",
-    "tier": "neutral",
-    "reason": "expected_gap",
+    "state": "withheld",
+    "tier": "withheld",
+    "reason": "cutoff_exceeded",
     "age": {
-     "value": 3,
+     "value": 4,
      "unit": "calendar_day"
     }
    },
    "next_expected_event": {
     "status": "not_applicable"
    },
-   "value_kind": "range",
-   "low_price": "8500.00",
-   "high_price": "9300.00",
-   "price_date": "2026-12-23",
-   "currency": "INR",
-   "comparison": {
-    "status": "available",
-    "previous_low_price": "8500.00",
-    "previous_high_price": "9300.00",
-    "previous_price_date": "2026-12-22",
-    "low_absolute_change": "0.00",
-    "high_absolute_change": "0.00",
-    "low_percentage_change": "0.00",
-    "high_percentage_change": "0.00"
-   }
+   "last_valid_price_date": "2026-12-23"
   }
  ]
 }
