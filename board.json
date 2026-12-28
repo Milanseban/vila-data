@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "ee04c0f8-522a-47b8-864d-78dea893c20f",
- "computed_at": "2026-12-28T04:20:35.440Z",
+ "snapshot_id": "a3db47e2-64d2-4b2d-be7f-777692361f75",
+ "computed_at": "2026-12-28T12:20:43.467Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,11 +9,11 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2026-12-28T04:20:35.000Z",
-   "fetched_at": "2026-12-28T04:20:35.000Z",
+   "checked_at": "2026-12-28T12:20:43.000Z",
+   "fetched_at": "2026-12-28T12:20:43.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
@@ -22,12 +22,12 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2026-12-28T04:20:35.000Z",
+   "checked_at": "2026-12-28T12:20:43.000Z",
    "fetched_at": "2026-12-25T17:56:24.000Z",
    "health": {
     "state": "not_updating",
     "reason": "fetch_failed",
-    "since": "2026-12-28T04:20:35.000Z"
+    "since": "2026-12-28T12:20:43.000Z"
    }
   },
   {
@@ -36,11 +36,11 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-28T04:20:35.000Z",
-   "fetched_at": "2026-12-28T04:20:35.000Z",
+   "checked_at": "2026-12-28T12:20:43.000Z",
+   "fetched_at": "2026-12-28T12:20:43.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   },
   {
@@ -49,12 +49,12 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2026-12-28T04:20:35.000Z",
-   "fetched_at": "2026-12-26T04:20:37.000Z",
+   "checked_at": "2026-12-28T12:20:43.000Z",
+   "fetched_at": "2026-12-28T12:20:43.000Z",
    "health": {
     "state": "not_updating",
-    "reason": "fetch_failed",
-    "since": "2026-12-28T04:20:35.000Z"
+    "reason": "cutoff_exceeded",
+    "since": "2026-12-26T18:30:00.000Z"
    }
   }
  ],
@@ -63,14 +63,7 @@
   {
    "code": "fetch_failed",
    "scope": "source",
-   "occurred_at": "2026-12-28T04:20:35.000Z",
-   "retryable": true,
-   "source_id": "coffee_board_daily_report"
-  },
-  {
-   "code": "fetch_failed",
-   "scope": "source",
-   "occurred_at": "2026-12-28T04:20:35.000Z",
+   "occurred_at": "2026-12-28T12:20:43.000Z",
    "retryable": true,
    "source_id": "pepper_ncdex_spot"
   }
@@ -87,9 +80,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "working_day"
     }
    },
@@ -97,15 +90,15 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "28050.00",
-   "price_date": "2026-12-26",
+   "price": "28300.00",
+   "price_date": "2026-12-28",
    "currency": "INR",
    "comparison": {
     "status": "available",
-    "previous_price": "27950.00",
-    "previous_price_date": "2026-12-24",
-    "absolute_change": "100.00",
-    "percentage_change": "0.36"
+    "previous_price": "28050.00",
+    "previous_price_date": "2026-12-26",
+    "absolute_change": "250.00",
+    "percentage_change": "0.89"
    },
    "sparkline": [
     {
@@ -212,6 +205,11 @@
      "price_date": "2026-12-26",
      "price": "28050.00",
      "source_id": "rubber_official_rubberboard"
+    },
+    {
+     "price_date": "2026-12-28",
+     "price": "28300.00",
+     "source_id": "rubber_official_rubberboard"
     }
    ]
   },
@@ -246,9 +244,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "expected_gap",
+    "reason": "current_publication",
     "age": {
-     "value": 1,
+     "value": 0,
      "unit": "scheduled_auction"
     }
    },
@@ -256,16 +254,16 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "2876.51",
-   "price_date": "2026-12-26",
+   "price": "2943.55",
+   "price_date": "2026-12-28",
    "currency": "INR",
-   "auction_id": "2026-12-26-green-house-cardamom-mktg-india-pvt-ltd",
+   "auction_id": "2026-12-28-rns-spices",
    "comparison": {
     "status": "available",
-    "previous_price": "2640.19",
-    "previous_price_date": "2026-12-24",
-    "absolute_change": "236.32",
-    "percentage_change": "8.95"
+    "previous_price": "2876.51",
+    "previous_price_date": "2026-12-26",
+    "absolute_change": "67.04",
+    "percentage_change": "2.33"
    },
    "sparkline": [
     {
@@ -356,6 +354,11 @@
     {
      "price_date": "2026-12-26",
      "price": "2876.51",
+     "source_id": "cardamom_indianspices_eauction"
+    },
+    {
+     "price_date": "2026-12-28",
+     "price": "2943.55",
      "source_id": "cardamom_indianspices_eauction"
     }
    ]

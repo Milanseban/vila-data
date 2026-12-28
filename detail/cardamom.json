@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "ee04c0f8-522a-47b8-864d-78dea893c20f",
- "computed_at": "2026-12-28T04:20:35.440Z",
+ "snapshot_id": "a3db47e2-64d2-4b2d-be7f-777692361f75",
+ "computed_at": "2026-12-28T12:20:43.467Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2876.51",
-  "price_date": "2026-12-26",
+  "price": "2943.55",
+  "price_date": "2026-12-28",
   "currency": "INR",
-  "auction_id": "2026-12-26-green-house-cardamom-mktg-india-pvt-ltd",
+  "auction_id": "2026-12-28-rns-spices",
   "comparison": {
    "status": "available",
-   "previous_price": "2640.19",
-   "previous_price_date": "2026-12-24",
-   "absolute_change": "236.32",
-   "percentage_change": "8.95"
+   "previous_price": "2876.51",
+   "previous_price_date": "2026-12-26",
+   "absolute_change": "67.04",
+   "percentage_change": "2.33"
   },
   "sparkline": [
    {
@@ -124,6 +124,11 @@
     "price_date": "2026-12-26",
     "price": "2876.51",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2026-12-28",
+    "price": "2943.55",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -134,25 +139,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2026-12-28T04:20:35.000Z",
-   "fetched_at": "2026-12-28T04:20:35.000Z",
+   "checked_at": "2026-12-28T12:20:43.000Z",
+   "fetched_at": "2026-12-28T12:20:43.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-26",
- "headline_auction_id": "2026-12-26-green-house-cardamom-mktg-india-pvt-ltd",
+ "auction_date": "2026-12-28",
+ "headline_auction_id": "2026-12-28-rns-spices",
  "auctions": [
   {
-   "auctioneer": "Green House Cardamom Mktg.India Pvt. Ltd",
-   "average": "2876.51",
-   "max": "3309.00",
-   "min": "2456.00",
-   "lots": "165",
-   "sold_kg": "40934",
-   "arrived_kg": "41964.2"
+   "auctioneer": "RNS SPICES",
+   "average": "2943.55",
+   "max": "3300.00",
+   "min": "2659.00",
+   "lots": "158",
+   "sold_kg": "45518.8",
+   "arrived_kg": "45904.2"
   }
  ]
 }
