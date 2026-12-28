@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T12:20:43Z",
+ "generated_at": "2026-12-28T13:16:59Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-28T12:20:43Z",
+   "checked_at": "2026-12-28T13:16:59Z",
    "status": "fresh",
-   "last_success_at": "2026-12-28T12:20:43Z",
+   "last_success_at": "2026-12-28T13:16:59Z",
    "error": null,
    "groups": [
     {
@@ -62,7 +62,7 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-28T12:20:43Z",
+   "checked_at": "2026-12-28T13:16:59Z",
    "error": "ValueError: ncdex: NcdexSpotError: no PEPPER rows; ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 1: [{'date': '24-Dec-2026', 'crop': 'Pepper', 'location': 'Cochin', 'state': 'KERALA', 'grade': 'Ungarb | backup: ValueError: newest weekly pepper price is 23 days old",
    "last_success_at": "2026-12-25T17:56:24Z",
    "status": "stale",
@@ -91,9 +91,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-28T12:20:43Z",
+   "checked_at": "2026-12-28T13:16:59Z",
    "status": "fresh",
-   "last_success_at": "2026-12-28T12:20:43Z",
+   "last_success_at": "2026-12-28T13:16:59Z",
    "error": null,
    "groups": [
     {
@@ -121,9 +121,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-28T12:20:43Z",
+   "checked_at": "2026-12-28T13:16:59Z",
    "status": "fresh",
-   "last_success_at": "2026-12-28T12:20:43Z",
+   "last_success_at": "2026-12-28T13:16:59Z",
    "error": null,
    "groups": [
     {
