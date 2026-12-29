@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T12:42:03Z",
+ "generated_at": "2026-12-29T16:20:51Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-29T12:42:03Z",
+   "checked_at": "2026-12-29T16:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-29T12:42:03Z",
+   "last_success_at": "2026-12-29T16:20:51Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-29T12:42:03Z",
+   "checked_at": "2026-12-29T16:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-29T12:42:03Z",
+   "last_success_at": "2026-12-29T16:20:51Z",
    "error": null,
    "groups": [
     {
@@ -94,9 +94,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-29T12:42:03Z",
+   "checked_at": "2026-12-29T16:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-29T12:42:03Z",
+   "last_success_at": "2026-12-29T16:20:51Z",
    "error": null,
    "groups": [
     {
@@ -113,6 +113,15 @@
        "lots": "113",
        "sold_kg": "19086.5",
        "arrived_kg": "20040.6"
+      },
+      {
+       "auctioneer": "SPECIALITY INDIAN FOOD PARKS EXPORTS PRIVATE LIMITED",
+       "average": "2947.14",
+       "max": "3732.00",
+       "min": "2637.00",
+       "lots": "175",
+       "sold_kg": "55285.6",
+       "arrived_kg": "55285.6"
       }
      ]
     }
@@ -124,9 +133,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-29T12:42:03Z",
+   "checked_at": "2026-12-29T16:20:51Z",
    "status": "fresh",
-   "last_success_at": "2026-12-29T12:42:03Z",
+   "last_success_at": "2026-12-29T16:20:51Z",
    "error": null,
    "groups": [
     {
