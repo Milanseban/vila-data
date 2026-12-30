@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T11:57:18Z",
+ "generated_at": "2026-12-30T12:20:46Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-30T11:57:18Z",
+   "checked_at": "2026-12-30T12:20:46Z",
    "status": "fresh",
-   "last_success_at": "2026-12-30T11:57:18Z",
+   "last_success_at": "2026-12-30T12:20:46Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-30T11:57:18Z",
+   "checked_at": "2026-12-30T12:20:46Z",
    "status": "fresh",
-   "last_success_at": "2026-12-30T11:57:18Z",
+   "last_success_at": "2026-12-30T12:20:46Z",
    "error": null,
    "groups": [
     {
@@ -81,11 +81,27 @@
        "polled_at_ist": "15:54"
       }
      ]
+    },
+    {
+     "id": "cochin",
+     "market": "Cochin",
+     "unit": "INR per kg",
+     "price_date": "2026-12-30",
+     "via": "daily_page",
+     "report_url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html",
+     "rows": [
+      {
+       "grade": "Garbled",
+       "price": "760.00"
+      },
+      {
+       "grade": "Ungarbled",
+       "price": "740.00"
+      }
+     ]
     }
    ],
-   "source_notes": [
-    "ipsta: PepperValidationError: expected exactly 2 Pepper rows (one Garbled, one Ungarbled), found 0: []"
-   ]
+   "source_notes": null
   },
   {
    "id": "cardamom",
@@ -93,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-30T11:57:18Z",
+   "checked_at": "2026-12-30T12:20:46Z",
    "status": "fresh",
-   "last_success_at": "2026-12-30T11:57:18Z",
+   "last_success_at": "2026-12-30T12:20:46Z",
    "error": null,
    "groups": [
     {
@@ -123,9 +139,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-30T11:57:18Z",
+   "checked_at": "2026-12-30T12:20:46Z",
    "status": "fresh",
-   "last_success_at": "2026-12-30T11:57:18Z",
+   "last_success_at": "2026-12-30T12:20:46Z",
    "error": null,
    "groups": [
     {
