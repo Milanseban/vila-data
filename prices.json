@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:26:07Z",
+ "generated_at": "2026-12-31T16:20:43Z",
  "crops": [
   {
    "id": "rubber",
@@ -8,9 +8,9 @@
     "name": "Rubber Board",
     "url": "https://www.rubberboard.gov.in/public?lang=E"
    },
-   "checked_at": "2026-12-31T12:26:07Z",
+   "checked_at": "2026-12-31T16:20:43Z",
    "status": "fresh",
-   "last_success_at": "2026-12-31T12:26:07Z",
+   "last_success_at": "2026-12-31T16:20:43Z",
    "error": null,
    "groups": [
     {
@@ -62,9 +62,9 @@
     "name": "NCDEX spot (Kochi); Spices Board (IPSTA)",
     "url": "https://www.indianspices.com/marketing/price/domestic/current-market-price.html"
    },
-   "checked_at": "2026-12-31T12:26:07Z",
+   "checked_at": "2026-12-31T16:20:43Z",
    "status": "fresh",
-   "last_success_at": "2026-12-31T12:26:07Z",
+   "last_success_at": "2026-12-31T16:20:43Z",
    "error": null,
    "groups": [
     {
@@ -109,9 +109,9 @@
     "name": "Spices Board e-auction",
     "url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html"
    },
-   "checked_at": "2026-12-31T12:26:07Z",
+   "checked_at": "2026-12-31T16:20:43Z",
    "status": "fresh",
-   "last_success_at": "2026-12-31T12:26:07Z",
+   "last_success_at": "2026-12-31T16:20:43Z",
    "error": null,
    "groups": [
     {
@@ -128,6 +128,15 @@
        "lots": "265",
        "sold_kg": "88030",
        "arrived_kg": "89607"
+      },
+      {
+       "auctioneer": "CLIMATE NATURAL SPICES PRIVATE LIMITED",
+       "average": "2887.84",
+       "max": "3405.00",
+       "min": "2328.00",
+       "lots": "180",
+       "sold_kg": "37897.9",
+       "arrived_kg": "37897.9"
       }
      ]
     }
@@ -139,9 +148,9 @@
     "name": "Coffee Board",
     "url": "https://coffeeboard.gov.in/Market_Info.aspx"
    },
-   "checked_at": "2026-12-31T12:26:07Z",
+   "checked_at": "2026-12-31T16:20:43Z",
    "status": "fresh",
-   "last_success_at": "2026-12-31T12:26:07Z",
+   "last_success_at": "2026-12-31T16:20:43Z",
    "error": null,
    "groups": [
     {
