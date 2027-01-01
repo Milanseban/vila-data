@@ -1,8 +1,8 @@
 {
  "proposal_version": "0.2.0-proposed",
  "screen_id": "2g-live",
- "snapshot_id": "6ed9758e-9256-4c8c-b935-268f64dbe514",
- "computed_at": "2027-01-01T04:20:40.329Z",
+ "snapshot_id": "1c207130-d4ab-40ad-add6-1fdedaa3c60b",
+ "computed_at": "2027-01-01T12:20:44.549Z",
  "current": {
   "crop": "cardamom",
   "form": "small_cardamom",
@@ -13,9 +13,9 @@
   "availability": {
    "state": "priced",
    "tier": "neutral",
-   "reason": "expected_gap",
+   "reason": "current_publication",
    "age": {
-    "value": 1,
+    "value": 0,
     "unit": "scheduled_auction"
    }
   },
@@ -23,16 +23,16 @@
    "status": "not_applicable"
   },
   "value_kind": "point",
-  "price": "2842.74",
-  "price_date": "2026-12-31",
+  "price": "2839.78",
+  "price_date": "2027-01-01",
   "currency": "INR",
-  "auction_id": "2026-12-31-the-cardamom-planters-marketing-co-operative-society-limited",
+  "auction_id": "2027-01-01-spice-more-trading-company-kumily",
   "comparison": {
    "status": "available",
-   "previous_price": "2873.46",
-   "previous_price_date": "2026-12-30",
-   "absolute_change": "-30.72",
-   "percentage_change": "-1.07"
+   "previous_price": "2842.74",
+   "previous_price_date": "2026-12-31",
+   "absolute_change": "-2.96",
+   "percentage_change": "-0.10"
   },
   "sparkline": [
    {
@@ -144,6 +144,11 @@
     "price_date": "2026-12-31",
     "price": "2842.74",
     "source_id": "cardamom_indianspices_eauction"
+   },
+   {
+    "price_date": "2027-01-01",
+    "price": "2839.78",
+    "source_id": "cardamom_indianspices_eauction"
    }
   ]
  },
@@ -154,25 +159,25 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2027-01-01T04:20:40.000Z",
-   "fetched_at": "2027-01-01T04:20:40.000Z",
+   "checked_at": "2027-01-01T12:20:44.000Z",
+   "fetched_at": "2027-01-01T12:20:44.000Z",
    "health": {
     "state": "healthy",
-    "reason": "no_publication_expected"
+    "reason": "operating_normally"
    }
   }
  ],
- "auction_date": "2026-12-31",
- "headline_auction_id": "2026-12-31-the-cardamom-planters-marketing-co-operative-society-limited",
+ "auction_date": "2027-01-01",
+ "headline_auction_id": "2027-01-01-spice-more-trading-company-kumily",
  "auctions": [
   {
-   "auctioneer": "THE CARDAMOM PLANTERS MARKETING CO-OPERATIVE SOCIETY LIMITED",
-   "average": "2842.74",
-   "max": "3474.00",
-   "min": "2527.00",
-   "lots": "265",
-   "sold_kg": "88030",
-   "arrived_kg": "89607"
+   "auctioneer": "Spice More Trading Company, Kumily",
+   "average": "2839.78",
+   "max": "3213.00",
+   "min": "2518.00",
+   "lots": "267",
+   "sold_kg": "107183.3",
+   "arrived_kg": "109301.9"
   }
  ]
 }
