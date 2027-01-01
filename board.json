@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "snapshot_id": "90f1eb71-3ff6-40d3-9cbc-057d050a5103",
- "computed_at": "2027-01-01T16:20:46.764Z",
+ "snapshot_id": "720ac47b-9cae-43fe-9dad-ff2538ad4c25",
+ "computed_at": "2027-01-01T19:02:50.750Z",
  "sources": [
   {
    "source_id": "rubber_official_rubberboard",
@@ -9,11 +9,11 @@
    "publisher_name": "Rubber Board of India",
    "attribution": "Natural rubber reference prices from Rubber Board of India",
    "source_url": "https://www.rubberboard.gov.in/public?lang=E",
-   "checked_at": "2027-01-01T16:20:46.000Z",
-   "fetched_at": "2027-01-01T16:20:46.000Z",
+   "checked_at": "2027-01-01T19:02:50.000Z",
+   "fetched_at": "2027-01-01T19:02:50.000Z",
    "health": {
     "state": "healthy",
-    "reason": "operating_normally"
+    "reason": "no_publication_expected"
    }
   },
   {
@@ -22,8 +22,8 @@
    "publisher_name": "NCDEX",
    "attribution": "Kochi black pepper spot price polled by NCDEX (550 g/l, ex-warehouse, excluding GST)",
    "source_url": "https://www.ncdex.com/markets/spotprices",
-   "checked_at": "2027-01-01T16:20:46.000Z",
-   "fetched_at": "2027-01-01T16:20:46.000Z",
+   "checked_at": "2027-01-01T19:02:50.000Z",
+   "fetched_at": "2027-01-01T19:02:50.000Z",
    "health": {
     "state": "healthy",
     "reason": "operating_normally"
@@ -35,11 +35,11 @@
    "publisher_name": "Spices Board India",
    "attribution": "Small cardamom e-auction prices from Spices Board India",
    "source_url": "https://www.indianspices.com/marketing/price/domestic/daily-price.html",
-   "checked_at": "2027-01-01T16:20:46.000Z",
-   "fetched_at": "2027-01-01T16:20:46.000Z",
+   "checked_at": "2027-01-01T19:02:50.000Z",
+   "fetched_at": "2027-01-01T19:02:50.000Z",
    "health": {
     "state": "healthy",
-    "reason": "operating_normally"
+    "reason": "no_publication_expected"
    }
   },
   {
@@ -48,11 +48,11 @@
    "publisher_name": "Coffee Board of India",
    "attribution": "Raw coffee prices from the Coffee Board of India Daily Coffee Market Report",
    "source_url": "https://coffeeboard.gov.in/Market_Info.aspx",
-   "checked_at": "2027-01-01T16:20:46.000Z",
-   "fetched_at": "2027-01-01T16:20:46.000Z",
+   "checked_at": "2027-01-01T19:02:50.000Z",
+   "fetched_at": "2027-01-01T19:02:50.000Z",
    "health": {
     "state": "healthy",
-    "reason": "operating_normally"
+    "reason": "no_publication_expected"
    }
   }
  ],
@@ -70,9 +70,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "current_publication",
+    "reason": "expected_gap",
     "age": {
-     "value": 0,
+     "value": 1,
      "unit": "working_day"
     }
    },
@@ -243,15 +243,15 @@
     "status": "not_applicable"
    },
    "value_kind": "point",
-   "price": "760.80",
-   "price_date": "2026-12-31",
+   "price": "761.30",
+   "price_date": "2027-01-01",
    "currency": "INR",
    "comparison": {
     "status": "available",
-    "previous_price": "763.45",
-    "previous_price_date": "2026-12-30",
-    "absolute_change": "-2.65",
-    "percentage_change": "-0.35"
+    "previous_price": "760.80",
+    "previous_price_date": "2026-12-31",
+    "absolute_change": "0.50",
+    "percentage_change": "0.07"
    },
    "sparkline": [
     {
@@ -358,6 +358,11 @@
      "price_date": "2026-12-31",
      "price": "760.80",
      "source_id": "pepper_ncdex_spot"
+    },
+    {
+     "price_date": "2027-01-01",
+     "price": "761.30",
+     "source_id": "pepper_ncdex_spot"
     }
    ]
   },
@@ -371,9 +376,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "current_publication",
+    "reason": "expected_gap",
     "age": {
-     "value": 0,
+     "value": 1,
      "unit": "scheduled_auction"
     }
    },
@@ -520,9 +525,9 @@
    "availability": {
     "state": "priced",
     "tier": "neutral",
-    "reason": "normal_publication_lag",
+    "reason": "expected_gap",
     "age": {
-     "value": 1,
+     "value": 2,
      "unit": "calendar_day"
     }
    },
